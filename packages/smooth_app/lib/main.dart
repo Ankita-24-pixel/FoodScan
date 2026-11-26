@@ -24,7 +24,6 @@ import 'package:smooth_app/data_models/user_management_provider.dart';
 import 'package:smooth_app/database/dao_string.dart';
 import 'package:smooth_app/database/local_database.dart';
 import 'package:smooth_app/generic_lib/animations/rive_animation.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
 import 'package:smooth_app/helpers/analytics_helper.dart';
 import 'package:smooth_app/helpers/camera_helper.dart';
 import 'package:smooth_app/helpers/entry_points_helper.dart';
@@ -62,7 +61,8 @@ void main() {
   }
 }
 
-late final bool _screenshots;
+bool _screenshots = false;
+bool _nativeSplashPreserved = false;
 
 Future<void> launchSmoothApp({
   required Scanner barcodeScanner,
@@ -87,6 +87,7 @@ Future<void> launchSmoothApp({
       WidgetsFlutterBinding.ensureInitialized();
   await RiveNative.init();
   FlutterNativeSplash.preserve(widgetsBinding: widgetsBinding);
+  _nativeSplashPreserved = true;
 
   _enableEdgeToEdgeMode();
 
@@ -177,6 +178,11 @@ class _SmoothAppState extends State<SmoothApp> {
   void initState() {
     super.initState();
     _initFuture = _init2();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        _removeNativeSplash();
+      }
+    });
   }
 
   Future<bool> _init2() async {
@@ -204,17 +210,10 @@ class _SmoothAppState extends State<SmoothApp> {
             ex: snapshot.error,
             stacktrace: snapshot.stackTrace,
           );
-          FlutterNativeSplash.remove();
           return _buildError(snapshot);
         }
         if (snapshot.connectionState != ConnectionState.done) {
-          //We don't need a loading indicator since the splash screen is still visible
-          return EMPTY_WIDGET;
-        }
-
-        if (!_screenshots) {
-          // ending FlutterNativeSplash.preserve()
-          FlutterNativeSplash.remove();
+          return _buildLoadingScreen();
         }
 
         return MultiProvider(
@@ -316,4 +315,19 @@ class _SmoothAppState extends State<SmoothApp> {
       ),
     );
   }
+
+  Widget _buildLoadingScreen() {
+    return const MaterialApp(
+      debugShowCheckedModeBanner: false,
+      home: Scaffold(body: Center(child: CircularProgressIndicator.adaptive())),
+    );
+  }
+}
+
+void _removeNativeSplash() {
+  if (!_nativeSplashPreserved) {
+    return;
+  }
+  _nativeSplashPreserved = false;
+  FlutterNativeSplash.remove();
 }
