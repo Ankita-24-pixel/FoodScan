@@ -1,4 +1,4 @@
-package org.openfoodfacts.scanner
+package org.foodscan.app
 
 
 import androidx.annotation.NonNull

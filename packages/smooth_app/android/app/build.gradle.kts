@@ -16,7 +16,7 @@ kotlin {
 }
 
 android {
-    namespace = "org.openfoodfacts.app"
+    namespace = "org.foodscan.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -27,7 +27,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "org.openfoodfacts.scanner"
+        applicationId = "org.foodscan.scanner"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode

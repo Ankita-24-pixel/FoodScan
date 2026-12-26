@@ -1,4 +1,4 @@
-package org.openfoodfacts.app
+package org.foodscan.app
 
 import android.app.PendingIntent
 import android.content.Intent
@@ -6,7 +6,7 @@ import android.os.Build
 import android.service.quicksettings.Tile
 import android.service.quicksettings.TileService
 import androidx.annotation.RequiresApi
-import org.openfoodfacts.app.MainActivity
+import org.foodscan.app.MainActivity
 
 @RequiresApi(Build.VERSION_CODES.N)
 class AppMainTile : TileService() {

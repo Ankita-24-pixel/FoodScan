@@ -1,4 +1,4 @@
-package org.openfoodfacts.app
+package org.foodscan.app
 
 import io.flutter.embedding.android.FlutterActivity
 
