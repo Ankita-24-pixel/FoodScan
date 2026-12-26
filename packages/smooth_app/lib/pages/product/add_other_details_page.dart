@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task_details.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_text_form_field.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/common/product_buttons.dart';
-import 'package:smooth_app/pages/product/may_exit_page_helper.dart';
-import 'package:smooth_app/pages/text_field_helper.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/will_pop_scope.dart';
+import 'package:foodscan/background/background_task_details.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_text_form_field.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/common/product_buttons.dart';
+import 'package:foodscan/pages/product/may_exit_page_helper.dart';
+import 'package:foodscan/pages/text_field_helper.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/will_pop_scope.dart';
 
 /// Input of a product's less significant details, like website.
 class AddOtherDetailsPage extends StatefulWidget {

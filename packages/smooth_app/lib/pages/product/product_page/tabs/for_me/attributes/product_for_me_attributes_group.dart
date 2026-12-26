@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/attributes_card_helper.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_page.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/attribute_extensions.dart';
-import 'package:smooth_app/pages/product/product_page/widgets/product_page_title.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/attributes_card_helper.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_page.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/attribute_extensions.dart';
+import 'package:foodscan/pages/product/product_page/widgets/product_page_title.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class ProductForMeAttributesGroup extends StatelessWidget {
   const ProductForMeAttributesGroup({

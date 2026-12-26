@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:rive/rive.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
 import 'package:visibility_detector/visibility_detector.dart';
 
 /// A wrapper widget for Rive animations that supports visibility detection.

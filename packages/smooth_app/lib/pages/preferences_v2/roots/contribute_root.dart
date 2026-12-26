@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:smooth_app/helpers/contribute_ui_helper.dart';
-import 'package:smooth_app/helpers/global_vars.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences_v2/cards/preference_card.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/url_preference_tile.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/helpers/contribute_ui_helper.dart';
+import 'package:foodscan/helpers/global_vars.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences_v2/cards/preference_card.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/url_preference_tile.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ContributeRoot extends PreferencesRoot {
   const ContributeRoot({required super.title});

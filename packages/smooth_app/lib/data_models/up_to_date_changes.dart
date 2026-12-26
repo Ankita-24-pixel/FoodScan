@@ -1,7 +1,7 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/database/dao_transient_operation.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/database/dao_transient_operation.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Sequence of minimalist product changes.
 class UpToDateChanges {

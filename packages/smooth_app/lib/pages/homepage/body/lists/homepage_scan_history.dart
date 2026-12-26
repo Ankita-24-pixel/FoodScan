@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/data_models/continuous_scan_model.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/homepage/body/homepage_list_title.dart';
-import 'package:smooth_app/pages/homepage/body/homepage_scanned_list.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/data_models/continuous_scan_model.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/homepage/body/homepage_list_title.dart';
+import 'package:foodscan/pages/homepage/body/homepage_scanned_list.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
 
 class HomePageScanHistory extends StatelessWidget {
   const HomePageScanHistory({super.key});

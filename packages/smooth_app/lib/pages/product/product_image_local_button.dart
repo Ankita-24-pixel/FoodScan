@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/image_crop_page.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/pages/product/product_image_button.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/image_crop_page.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/pages/product/product_image_button.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 /// Button asking for a "local" photo (new from camera, existing from gallery).
 class ProductImageLocalButton extends ProductImageButton {

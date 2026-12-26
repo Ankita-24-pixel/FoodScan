@@ -1,24 +1,24 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task.dart';
-import 'package:smooth_app/background/background_task_add_other_price.dart';
-import 'package:smooth_app/background/background_task_add_price.dart';
-import 'package:smooth_app/background/background_task_crop.dart';
-import 'package:smooth_app/background/background_task_details.dart';
-import 'package:smooth_app/background/background_task_download_products.dart';
-import 'package:smooth_app/background/background_task_folksonomy.dart';
-import 'package:smooth_app/background/background_task_full_refresh.dart';
-import 'package:smooth_app/background/background_task_hunger_games.dart';
-import 'package:smooth_app/background/background_task_image.dart';
-import 'package:smooth_app/background/background_task_language_refresh.dart';
-import 'package:smooth_app/background/background_task_offline.dart';
-import 'package:smooth_app/background/background_task_progressing.dart';
-import 'package:smooth_app/background/background_task_refresh_later.dart';
-import 'package:smooth_app/background/background_task_top_barcodes.dart';
-import 'package:smooth_app/background/background_task_unselect.dart';
-import 'package:smooth_app/database/dao_int.dart';
-import 'package:smooth_app/database/dao_transient_operation.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/background/background_task.dart';
+import 'package:foodscan/background/background_task_add_other_price.dart';
+import 'package:foodscan/background/background_task_add_price.dart';
+import 'package:foodscan/background/background_task_crop.dart';
+import 'package:foodscan/background/background_task_details.dart';
+import 'package:foodscan/background/background_task_download_products.dart';
+import 'package:foodscan/background/background_task_folksonomy.dart';
+import 'package:foodscan/background/background_task_full_refresh.dart';
+import 'package:foodscan/background/background_task_hunger_games.dart';
+import 'package:foodscan/background/background_task_image.dart';
+import 'package:foodscan/background/background_task_language_refresh.dart';
+import 'package:foodscan/background/background_task_offline.dart';
+import 'package:foodscan/background/background_task_progressing.dart';
+import 'package:foodscan/background/background_task_refresh_later.dart';
+import 'package:foodscan/background/background_task_top_barcodes.dart';
+import 'package:foodscan/background/background_task_unselect.dart';
+import 'package:foodscan/database/dao_int.dart';
+import 'package:foodscan/database/dao_transient_operation.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 /// Type of a transient operation.
 ///

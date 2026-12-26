@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/generic_lib/empty_screen_layout.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/empty_screen_layout.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// A generic abstract class for handling infinite scrolling in lists.
 /// [T] is the type of items being displayed.

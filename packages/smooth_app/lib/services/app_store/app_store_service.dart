@@ -1,5 +1,5 @@
 import 'package:app_store_shared/app_store_shared.dart';
-import 'package:smooth_app/services/smooth_service.dart';
+import 'package:foodscan/services/smooth_service.dart';
 
 class AppStoreService extends SmoothService<AppStoreWrapper> {
   Future<void> openAppDetails() {

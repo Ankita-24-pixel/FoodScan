@@ -1,20 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/product_preferences.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/svg_icon_chip.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_product_image.dart';
-import 'package:smooth_app/helpers/attributes_card_helper.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/helpers/product_compatibility_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
-import 'package:smooth_app/pages/product/ordered_nutrients_cache.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/data_models/product_preferences.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/svg_icon_chip.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_product_image.dart';
+import 'package:foodscan/helpers/attributes_card_helper.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/helpers/product_compatibility_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
+import 'package:foodscan/pages/product/ordered_nutrients_cache.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 // cf. SummaryCard
 const List<String> _ATTRIBUTE_GROUP_ORDER = <String>[
@@ -225,13 +226,7 @@ class _CompareProducts3PageState extends State<CompareProducts3Page> {
   Widget? _getChild(final Attribute attribute, final Product product) {
     final Nutrient? nutrient = _getAttributeNutrient(attribute.id!);
     if (nutrient != null) {
-      if (product.nutriments == null) {
-        return null;
-      }
-      final double? value = product.nutriments!.getValue(
-        nutrient,
-        PerSize.oneHundredGrams,
-      );
+      final double? value = NutritionalValueResolver.value(product, nutrient);
       if (value == null) {
         return null;
       }

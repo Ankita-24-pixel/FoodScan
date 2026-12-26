@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/dao_string_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/locations/location_query_page.dart';
-import 'package:smooth_app/pages/product/common/search_helper.dart';
-import 'package:smooth_app/resources/app_icons.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
+import 'package:foodscan/database/dao_string_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/locations/location_query_page.dart';
+import 'package:foodscan/pages/product/common/search_helper.dart';
+import 'package:foodscan/resources/app_icons.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
 
 /// Search helper dedicated to location search.
 class SearchLocationHelper extends SearchHelper {

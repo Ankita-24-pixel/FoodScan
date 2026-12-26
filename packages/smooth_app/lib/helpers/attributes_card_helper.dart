@@ -1,9 +1,9 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/cards/data_cards/score_card.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/product/attribute_extensions.dart';
+import 'package:foodscan/cards/data_cards/score_card.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/product/attribute_extensions.dart';
 
 // TODO(Stephane): Evaluation should come directly from the BE.
 enum AttributeEvaluation {

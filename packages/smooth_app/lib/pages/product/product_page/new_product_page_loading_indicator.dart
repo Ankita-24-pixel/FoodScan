@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/helpers/color_extension.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_page/new_product_page.dart';
-import 'package:smooth_app/resources/app_animations.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_banner.dart';
+import 'package:foodscan/helpers/color_extension.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_page/new_product_page.dart';
+import 'package:foodscan/resources/app_animations.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_banner.dart';
 
 class ProductPageLoadingIndicator extends StatelessWidget {
   const ProductPageLoadingIndicator({this.addSafeArea = false, super.key});

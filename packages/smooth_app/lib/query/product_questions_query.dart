@@ -1,9 +1,9 @@
 import 'dart:async';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/query/questions_query.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/query/questions_query.dart';
 
 /// Robotoff questions helper, for questions about a product.
 class ProductQuestionsQuery extends QuestionsQuery {

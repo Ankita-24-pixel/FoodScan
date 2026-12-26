@@ -1,6 +1,6 @@
 import 'package:fimber/fimber.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
-import 'package:smooth_app/services/logs/fimber/trees/base_fimber_tree.dart';
+import 'package:foodscan/services/logs/fimber/trees/base_fimber_tree.dart';
 
 /// Custom Fimber [LogTree] that send logs to Sentry
 class SentryFimberTree extends BaseFimberTree {

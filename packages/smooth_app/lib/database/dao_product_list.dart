@@ -3,10 +3,10 @@ import 'dart:convert';
 
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/abstract_dao.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/abstract_dao.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// "Total size" fake value for lists that are not partial/paged.
 const int _uselessTotalSizeValue = 0;

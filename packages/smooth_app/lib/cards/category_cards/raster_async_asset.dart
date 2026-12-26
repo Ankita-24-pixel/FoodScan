@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:smooth_app/cards/category_cards/asset_cache_helper.dart';
-import 'package:smooth_app/helpers/app_helper.dart';
+import 'package:foodscan/cards/category_cards/asset_cache_helper.dart';
+import 'package:foodscan/helpers/app_helper.dart';
 
 /// Widget with async load of raster asset file (png, jpeg).
 class RasterAsyncAsset extends StatefulWidget {

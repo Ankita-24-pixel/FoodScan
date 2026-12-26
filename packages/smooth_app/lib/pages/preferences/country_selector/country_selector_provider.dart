@@ -70,6 +70,11 @@ class _CountrySelectorProvider extends PreferencesSelectorProvider<Country> {
         }
       }
     }
+    for (final Country country in countries) {
+      if (country == ProductQuery.defaultCountry) {
+        return country;
+      }
+    }
     return countries[0];
   }
 

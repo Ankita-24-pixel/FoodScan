@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ProductFooterDataQualityButton extends StatelessWidget {
   const ProductFooterDataQualityButton();

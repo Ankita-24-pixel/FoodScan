@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class SmoothHtmlDecimal extends StatelessWidget {
   const SmoothHtmlDecimal({required this.index, super.key});

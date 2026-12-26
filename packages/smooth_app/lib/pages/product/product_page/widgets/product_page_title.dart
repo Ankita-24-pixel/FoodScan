@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class ProductPageTitle extends StatelessWidget {
   const ProductPageTitle({required this.label, this.trailing, super.key});

@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/query/product_query.dart';
 
 class BarcodeProductQuery {
   BarcodeProductQuery({

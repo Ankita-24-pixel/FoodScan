@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/helpers/collections_helper.dart';
+import 'package:foodscan/helpers/collections_helper.dart';
 
 const Color seed = Color(0xFFD4A017);
 

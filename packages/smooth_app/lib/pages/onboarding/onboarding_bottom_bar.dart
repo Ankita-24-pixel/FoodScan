@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
 
 /// Bottom Bar during onboarding. Typical use case: previous/next buttons.
 class OnboardingBottomBar extends StatelessWidget {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/price_header_container.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/price_header_container.dart';
 
 /// Price Product display (no price data here).
 ///

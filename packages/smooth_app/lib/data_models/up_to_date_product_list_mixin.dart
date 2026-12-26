@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Provides the most up-to-date local product list data for a StatefulWidget.
 @optionalTypeArgs

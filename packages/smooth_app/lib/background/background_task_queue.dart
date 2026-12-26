@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/database/dao_string_list.dart';
+import 'package:foodscan/database/dao_string_list.dart';
 
 /// Queues for Background Tasks.
 enum BackgroundTaskQueue {

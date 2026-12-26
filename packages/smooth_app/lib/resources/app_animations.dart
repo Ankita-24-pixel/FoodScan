@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:rive/rive.dart';
-import 'package:smooth_app/generic_lib/animations/rive_animation.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/animations/rive_animation.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class BarcodeAnimation extends StatelessWidget {
   const BarcodeAnimation({super.key});

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 import 'package:webview_flutter_android/webview_flutter_android.dart';
 import 'package:webview_flutter_wkwebview/webview_flutter_wkwebview.dart';

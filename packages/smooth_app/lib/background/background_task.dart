@@ -2,14 +2,14 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task_manager.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/background_task_refresh_later.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/widgets/smooth_floating_message.dart';
+import 'package:foodscan/background/background_task_manager.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/background_task_refresh_later.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/widgets/smooth_floating_message.dart';
 
 /// Abstract background task.
 abstract class BackgroundTask {

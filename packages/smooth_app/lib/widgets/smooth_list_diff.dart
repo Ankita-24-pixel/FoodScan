@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/widgets/widget_height.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/widgets/widget_height.dart';
 
 /// [AnimatedList] only animates insertions and deletions, but not moves.
 /// This widget only supports changing the order of items.

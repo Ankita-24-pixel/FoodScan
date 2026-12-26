@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:scanner_shared/scanner_shared.dart';
-import 'package:smooth_app/helpers/num_utils.dart';
-import 'package:smooth_app/pages/homepage/camera/peak_view/peak_view.dart';
-import 'package:smooth_app/pages/homepage/camera/view/ui/camera_view.dart';
-import 'package:smooth_app/pages/homepage/homepage.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/helpers/num_utils.dart';
+import 'package:foodscan/pages/homepage/camera/peak_view/peak_view.dart';
+import 'package:foodscan/pages/homepage/camera/view/ui/camera_view.dart';
+import 'package:foodscan/pages/homepage/homepage.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class HomePageExpandableView extends StatelessWidget {
   const HomePageExpandableView({

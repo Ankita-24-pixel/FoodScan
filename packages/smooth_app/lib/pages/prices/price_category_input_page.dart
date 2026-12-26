@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/input/smooth_autocomplete_text_field.dart';
-import 'package:smooth_app/pages/prices/price_meta_product.dart';
-import 'package:smooth_app/pages/product/may_exit_page_helper.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_expandable_floating_action_button.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/will_pop_scope.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/input/smooth_autocomplete_text_field.dart';
+import 'package:foodscan/pages/prices/price_meta_product.dart';
+import 'package:foodscan/pages/product/may_exit_page_helper.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_expandable_floating_action_button.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/will_pop_scope.dart';
 
 const EdgeInsetsDirectional _fieldPadding = EdgeInsetsDirectional.symmetric(
   horizontal: LARGE_SPACE,

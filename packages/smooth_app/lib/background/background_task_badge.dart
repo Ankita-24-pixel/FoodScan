@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Badge about pending background tasks.
 class BackgroundTaskBadge extends StatelessWidget {

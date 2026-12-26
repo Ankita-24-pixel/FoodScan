@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/services/nutrition_badge_evaluator.dart';
-import 'package:smooth_app/services/nutrition_thresholds.dart';
+import 'package:foodscan/services/nutrition_badge_evaluator.dart';
+import 'package:foodscan/services/nutrition_thresholds.dart';
 
 void main() {
   const NutritionBadgeEvaluator evaluator = NutritionBadgeEvaluator();

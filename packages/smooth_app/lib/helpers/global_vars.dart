@@ -1,6 +1,6 @@
 import 'package:app_store_shared/app_store_shared.dart';
 import 'package:scanner_shared/scanner_shared.dart';
-import 'package:smooth_app/helpers/entry_points_helper.dart';
+import 'package:foodscan/helpers/entry_points_helper.dart';
 
 class GlobalVars {
   GlobalVars._();

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 abstract class ExternalSearchPreferenceTile extends PreferenceTile {
   const ExternalSearchPreferenceTile({required super.icon}) : super(title: '');

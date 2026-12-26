@@ -4,9 +4,9 @@ import 'dart:ui' as ui;
 
 import 'package:crop_image/crop_image.dart';
 import 'package:flutter/material.dart';
-import 'package:smooth_app/background/background_task_image.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_parameters.dart';
+import 'package:foodscan/background/background_task_image.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_parameters.dart';
 
 /// Crop Helper for images in crop page: process to run when cropping an image.
 abstract class CropHelper {

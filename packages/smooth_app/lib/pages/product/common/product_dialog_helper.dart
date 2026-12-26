@@ -1,22 +1,22 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_button_with_arrow.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/generic_lib/loading_dialog.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
-import 'package:smooth_app/query/barcode_product_query.dart';
-import 'package:smooth_app/resources/app_animations.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_barcode_widget.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_button_with_arrow.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/generic_lib/loading_dialog.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
+import 'package:foodscan/query/barcode_product_query.dart';
+import 'package:foodscan/resources/app_animations.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_barcode_widget.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 /// Dialog helper for product barcode search
 class ProductDialogHelper {

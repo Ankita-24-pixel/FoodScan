@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_base_card.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/picture_not_found.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/gallery_view/product_image_gallery_view.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_base_card.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/picture_not_found.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/gallery_view/product_image_gallery_view.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class ProductTitleCard extends StatelessWidget {
   const ProductTitleCard(

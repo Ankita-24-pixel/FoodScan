@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_base_card.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_loading.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/scan/scan_product_card.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_base_card.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_loading.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/scan/scan_product_card.dart';
 
 /// Display of product for the scan page, after async load from local database.
 class ScanProductCardLoader extends StatelessWidget {

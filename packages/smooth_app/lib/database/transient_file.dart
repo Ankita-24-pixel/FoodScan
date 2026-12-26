@@ -4,9 +4,9 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_image_data.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
+import 'package:foodscan/data_models/product_image_data.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
 
 /// Transient Files, for an immediate local access before actual upload.
 class TransientFile {

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/square_preference_tile.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/square_preference_tile.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 /// A card that contains a list of [PreferenceTile].
 /// It is used to group related preferences together.

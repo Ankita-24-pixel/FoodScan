@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/homepage/homepage.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/homepage/homepage.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 class HomePageScannerPeakView extends StatelessWidget {
   const HomePageScannerPeakView({

@@ -2,18 +2,18 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/category_cards/abstract_cache.dart';
-import 'package:smooth_app/cards/category_cards/svg_cache.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels_builder.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_dev_mode.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/text/text_extensions.dart';
-import 'package:smooth_app/widgets/text/text_style_extensions.dart';
+import 'package:foodscan/cards/category_cards/abstract_cache.dart';
+import 'package:foodscan/cards/category_cards/svg_cache.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels_builder.dart';
+import 'package:foodscan/pages/preferences/user_preferences_dev_mode.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/text/text_extensions.dart';
+import 'package:foodscan/widgets/text/text_style_extensions.dart';
 
 class KnowledgePanelTitleCard extends StatelessWidget {
   const KnowledgePanelTitleCard({

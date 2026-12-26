@@ -4,11 +4,11 @@ import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_text_form_field.dart';
-import 'package:smooth_app/helpers/strings_helper.dart';
-import 'package:smooth_app/pages/input/debounced_text_editing_controller.dart';
-import 'package:smooth_app/pages/product/autocomplete.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_text_form_field.dart';
+import 'package:foodscan/helpers/strings_helper.dart';
+import 'package:foodscan/pages/input/debounced_text_editing_controller.dart';
+import 'package:foodscan/pages/product/autocomplete.dart';
 
 /// Autocomplete text field.
 class SmoothAutocompleteTextField extends StatefulWidget {

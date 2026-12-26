@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/transient_file.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/helpers/image_field_extension.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/helpers/pinch_to_zoom_indicator.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_indicator_icon.dart';
-import 'package:smooth_app/widgets/smooth_interactive_viewer.dart';
+import 'package:foodscan/database/transient_file.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/helpers/image_field_extension.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/helpers/pinch_to_zoom_indicator.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_indicator_icon.dart';
+import 'package:foodscan/widgets/smooth_interactive_viewer.dart';
 
 class EditProductImageViewer extends StatefulWidget {
   const EditProductImageViewer({

@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/abstract_sql_dao.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
+import 'package:foodscan/database/abstract_sql_dao.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
 import 'package:sqflite/sqflite.dart';
 
 /// DAO about OSM locations.

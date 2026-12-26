@@ -4,10 +4,10 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:smooth_app/background/background_task_barcode.dart';
-import 'package:smooth_app/background/background_task_product_change.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/database/transient_file.dart';
+import 'package:foodscan/background/background_task_barcode.dart';
+import 'package:foodscan/background/background_task_product_change.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/database/transient_file.dart';
 
 /// Abstract background task about generic file upload.
 abstract class BackgroundTaskUpload extends BackgroundTaskBarcode

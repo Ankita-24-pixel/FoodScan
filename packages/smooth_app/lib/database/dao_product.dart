@@ -6,12 +6,13 @@ import 'dart:typed_data';
 
 import 'package:flutter/rendering.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/abstract_sql_dao.dart';
-import 'package:smooth_app/database/bulk_deletable.dart';
-import 'package:smooth_app/database/bulk_manager.dart';
-import 'package:smooth_app/database/dao_product_last_access.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/iterable_helper.dart';
+import 'package:foodscan/database/abstract_sql_dao.dart';
+import 'package:foodscan/database/bulk_deletable.dart';
+import 'package:foodscan/database/bulk_manager.dart';
+import 'package:foodscan/database/dao_product_last_access.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/iterable_helper.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 import 'package:sqflite/sqflite.dart';
 
 class DaoProduct extends AbstractSqlDao implements BulkDeletable {
@@ -227,10 +228,14 @@ class DaoProduct extends AbstractSqlDao implements BulkDeletable {
     final List<dynamic> insertParameters = <dynamic>[];
     for (final Product product in products) {
       insertParameters.add(product.barcode);
+      final Map<String, dynamic> productJson = product.toJson();
+      final Map<String, dynamic> preparedNutriments =
+          NutritionalValueResolver.preparedValuesAsJson(product);
+      if (preparedNutriments.isNotEmpty) {
+        productJson['_foodscan_prepared_nutriments'] = preparedNutriments;
+      }
       insertParameters.add(
-        Uint8List.fromList(
-          gzip.encode(utf8.encode(jsonEncode(product.toJson()))),
-        ),
+        Uint8List.fromList(gzip.encode(utf8.encode(jsonEncode(productJson)))),
       );
       insertParameters.add(lastUpdate);
       insertParameters.add(language.offTag);
@@ -259,7 +264,18 @@ class DaoProduct extends AbstractSqlDao implements BulkDeletable {
     final String encodedJson = utf8.decode(gzip.decode(compressed.toList()));
     final Map<String, dynamic> decodedJson =
         json.decode(encodedJson) as Map<String, dynamic>;
-    return Product.fromJson(decodedJson);
+    final Object? prepared = decodedJson.remove(
+      '_foodscan_prepared_nutriments',
+    );
+    final Product product = Product.fromJson(decodedJson);
+    if (prepared is Map<String, dynamic>) {
+      NutritionalValueResolver.attachPreparedValues(
+        product,
+        prepared,
+        preparedPer: PerSize.oneHundredGrams.offTag,
+      );
+    }
+    return product;
   }
 
   /// For developers with stats in mind only.

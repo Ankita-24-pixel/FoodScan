@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/lazy_counter.dart';
-import 'package:smooth_app/pages/prices/price_meta_product.dart';
-import 'package:smooth_app/pages/prices/product_price_add_page.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/lazy_counter.dart';
+import 'package:foodscan/pages/prices/price_meta_product.dart';
+import 'package:foodscan/pages/prices/product_price_add_page.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Model that stores what we need to know for "get latest prices" queries.
 class GetPricesModel {

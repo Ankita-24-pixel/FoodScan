@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class PictureNotFound extends StatelessWidget {
   const PictureNotFound({

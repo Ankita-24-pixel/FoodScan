@@ -1,9 +1,9 @@
 import 'dart:async';
 
 import 'package:flutter/material.dart';
-import 'package:smooth_app/data_models/location_list_supplier.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
-import 'package:smooth_app/pages/product/common/loading_status.dart';
+import 'package:foodscan/data_models/location_list_supplier.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
+import 'package:foodscan/pages/product/common/loading_status.dart';
 
 /// Location query model, from location suppliers.
 class LocationQueryModel with ChangeNotifier {

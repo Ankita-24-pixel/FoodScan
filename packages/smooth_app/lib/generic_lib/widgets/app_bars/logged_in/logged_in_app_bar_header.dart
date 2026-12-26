@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/app_bars/app_bar_constanst.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/account_root.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/app_bars/app_bar_constanst.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences_v2/roots/account_root.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
 
 class LoggedInAppBarHeader extends StatelessWidget {
   const LoggedInAppBarHeader({required this.userId, super.key});

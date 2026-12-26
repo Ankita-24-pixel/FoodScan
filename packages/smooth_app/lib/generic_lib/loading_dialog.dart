@@ -3,11 +3,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/helpers/app_helper.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/helpers/app_helper.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 /// Dialog with a stop button, while a future is running.
 ///

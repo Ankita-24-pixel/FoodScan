@@ -3,15 +3,15 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_found.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/data_models/family_profiles.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/family/family_members_page.dart';
-import 'package:smooth_app/pages/family/family_product_card.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_found.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/data_models/family_profiles.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/family/family_members_page.dart';
+import 'package:foodscan/pages/family/family_product_card.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

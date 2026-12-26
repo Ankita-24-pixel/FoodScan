@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/food_preferences/models/pending_preferences.dart';
-import 'package:smooth_app/pages/food_preferences/widgets/unwanted_ingredients_input.dart';
-import 'package:smooth_app/widgets/smooth_switch.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/food_preferences/models/pending_preferences.dart';
+import 'package:foodscan/pages/food_preferences/widgets/unwanted_ingredients_input.dart';
+import 'package:foodscan/widgets/smooth_switch.dart';
 
 class FoodPreferenceAttributeRow extends StatelessWidget {
   const FoodPreferenceAttributeRow({

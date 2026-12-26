@@ -2,21 +2,21 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/html/smooth_html_widget.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/add_nutrition_button.dart';
-import 'package:smooth_app/pages/product/add_ocr_button.dart';
-import 'package:smooth_app/pages/product/add_packaging_button.dart';
-import 'package:smooth_app/pages/product/add_simple_input_button.dart';
-import 'package:smooth_app/pages/product/edit_product/edit_product_page.dart';
-import 'package:smooth_app/pages/product/product_field_editor.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_country_helper.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/html/smooth_html_widget.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/add_nutrition_button.dart';
+import 'package:foodscan/pages/product/add_ocr_button.dart';
+import 'package:foodscan/pages/product/add_packaging_button.dart';
+import 'package:foodscan/pages/product/add_simple_input_button.dart';
+import 'package:foodscan/pages/product/edit_product/edit_product_page.dart';
+import 'package:foodscan/pages/product/product_field_editor.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_country_helper.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 /// "Contribute Actions" for the knowledge panels.
 class KnowledgePanelActionCard extends StatelessWidget {

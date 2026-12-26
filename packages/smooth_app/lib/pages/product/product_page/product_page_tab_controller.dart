@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/pages/product/product_page/header/product_page_tabs.dart';
+import 'package:foodscan/pages/product/product_page/header/product_page_tabs.dart';
 
 class ProductPageTabController extends StatefulWidget {
   const ProductPageTabController({

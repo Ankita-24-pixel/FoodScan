@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/common/product_query_page_helper.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer.dart';
-import 'package:smooth_app/query/category_product_query.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/common/product_query_page_helper.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer.dart';
+import 'package:foodscan/query/category_product_query.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ProductFooterCompareButton extends StatelessWidget {
   const ProductFooterCompareButton();

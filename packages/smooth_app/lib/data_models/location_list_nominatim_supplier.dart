@@ -2,9 +2,9 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/location_list_supplier.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/data_models/location_list_supplier.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Asynchronously loads locations from Nominatim and OSM ids.
 class LocationListNominatimSupplier extends LocationListSupplier {

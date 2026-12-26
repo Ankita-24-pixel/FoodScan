@@ -3,14 +3,14 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:matomo_tracker/matomo_tracker.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/helpers/camera_helper.dart';
-import 'package:smooth_app/helpers/global_vars.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/pages/scan/camera_scan_page.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_view_padding.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/helpers/camera_helper.dart';
+import 'package:foodscan/helpers/global_vars.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/pages/scan/camera_scan_page.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_view_padding.dart';
 
 Future<String?> showSingleBarcodeScanner(BuildContext context) async {
   return showModalBottomSheet<String>(

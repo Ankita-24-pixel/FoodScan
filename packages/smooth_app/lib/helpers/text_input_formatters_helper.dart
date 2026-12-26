@@ -3,7 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
-import 'package:smooth_app/helpers/strings_helper.dart';
+import 'package:foodscan/helpers/strings_helper.dart';
 
 /// Custom formatter for text field, where only one decimal separator is allowed
 /// This separator is based on [NumberFormat], so it can be "." or "," depending

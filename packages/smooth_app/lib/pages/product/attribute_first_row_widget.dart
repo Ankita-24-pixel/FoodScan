@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/attribute_first_row_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/attribute_first_row_helper.dart';
 
 class AttributeFirstRowWidget extends StatefulWidget {
   const AttributeFirstRowWidget({required this.helper});

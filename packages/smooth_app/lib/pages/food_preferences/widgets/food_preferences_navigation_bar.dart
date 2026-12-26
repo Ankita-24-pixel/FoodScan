@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/widgets/v2/smooth_buttons_bar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/widgets/v2/smooth_buttons_bar.dart';
 
 class FoodPreferencesNavigationBar extends StatelessWidget {
   const FoodPreferencesNavigationBar({

@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/widgets/app_bars/logged_in/statistics_cards/app_bar_statistics_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/lazy_counter.dart';
-import 'package:smooth_app/pages/product/common/product_query_page_helper.dart';
-import 'package:smooth_app/query/paged_user_product_query.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/widgets/app_bars/logged_in/statistics_cards/app_bar_statistics_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/lazy_counter.dart';
+import 'package:foodscan/pages/product/common/product_query_page_helper.dart';
+import 'package:foodscan/query/paged_user_product_query.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
 
 class ContributionStatisticsCard extends StatelessWidget {
   const ContributionStatisticsCard({super.key});

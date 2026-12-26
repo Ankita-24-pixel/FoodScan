@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:smooth_app/data_models/family_member.dart';
+import 'package:foodscan/data_models/family_member.dart';
 import 'package:uuid/uuid.dart';
 
 /// Family details stay on this device and are never sent to product services.

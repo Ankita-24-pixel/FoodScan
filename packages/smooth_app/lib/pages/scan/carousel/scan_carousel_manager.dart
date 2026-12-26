@@ -1,6 +1,6 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
 
 /// Allow to control the [ScanPageCarousel] from outside
 class ExternalScanCarouselManager extends StatefulWidget {

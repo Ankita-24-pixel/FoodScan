@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/widgets/smooth_switch.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/widgets/smooth_switch.dart';
 
 class TogglePreferenceTile extends PreferenceTile {
   const TogglePreferenceTile({

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
 
 /// Standard text button for the "edit image" pages.
 class EditImageButton extends StatelessWidget {

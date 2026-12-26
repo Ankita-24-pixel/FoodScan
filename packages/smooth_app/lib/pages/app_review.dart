@@ -1,6 +1,6 @@
 import 'package:flutter/cupertino.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
 
 class AppReviewProvider extends ValueNotifier<AppReviewState> {
   AppReviewProvider(this.userPreferences) : super(AppReviewState.checking) {

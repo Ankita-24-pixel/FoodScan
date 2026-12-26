@@ -1,8 +1,8 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/location_list_nominatim_supplier.dart';
-import 'package:smooth_app/data_models/location_list_photon_supplier.dart';
-import 'package:smooth_app/data_models/location_osm_type_extension.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
+import 'package:foodscan/data_models/location_list_nominatim_supplier.dart';
+import 'package:foodscan/data_models/location_list_photon_supplier.dart';
+import 'package:foodscan/data_models/location_osm_type_extension.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
 
 /// Asynchronously loads locations.
 abstract class LocationListSupplier {

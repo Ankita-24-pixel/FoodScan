@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/login_result.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/dao_secured_string.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/data_models/login_result.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/dao_secured_string.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 class UserManagementProvider with ChangeNotifier {
   static const String _USER_ID = 'user_id';

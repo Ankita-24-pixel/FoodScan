@@ -4,17 +4,17 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/onboarding_data_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/app_helper.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_product_cards.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels_builder.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/onboarding/common/tooltip_shape_border.dart';
-import 'package:smooth_app/pages/onboarding/next_button.dart';
-import 'package:smooth_app/pages/onboarding/onboarding_flow_navigator.dart';
-import 'package:smooth_app/widgets/text/text_style_extensions.dart';
+import 'package:foodscan/data_models/onboarding_data_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/app_helper.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_product_cards.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels_builder.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/onboarding/common/tooltip_shape_border.dart';
+import 'package:foodscan/pages/onboarding/next_button.dart';
+import 'package:foodscan/pages/onboarding/onboarding_flow_navigator.dart';
+import 'package:foodscan/widgets/text/text_style_extensions.dart';
 
 class KnowledgePanelPageTemplate extends StatefulWidget {
   const KnowledgePanelPageTemplate({

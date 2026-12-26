@@ -1,5 +1,5 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Robotoff questions helper.
 abstract class QuestionsQuery {

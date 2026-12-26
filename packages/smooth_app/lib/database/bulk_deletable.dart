@@ -1,4 +1,4 @@
-import 'package:smooth_app/database/bulk_insertable.dart';
+import 'package:foodscan/database/bulk_insertable.dart';
 
 /// Interface for bulk database deletes.
 ///

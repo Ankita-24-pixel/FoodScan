@@ -2,10 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/news_feed/newsfeed_model.dart';
-import 'package:smooth_app/data_models/news_feed/newsfeed_provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
+import 'package:foodscan/data_models/news_feed/newsfeed_model.dart';
+import 'package:foodscan/data_models/news_feed/newsfeed_provider.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
 
 /// Listen to [AppNewsProvider] feed and provide a list of [AppNewsItem]
 /// randomly sorted by unread, then displayed and clicked news.

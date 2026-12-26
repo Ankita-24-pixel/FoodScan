@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/food_preferences/models/pending_preferences.dart';
-import 'package:smooth_app/pages/food_preferences/widgets/food_preference_attribute_row.dart';
-import 'package:smooth_app/pages/food_preferences/widgets/food_preferences_search_bar.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_banner.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/food_preferences/models/pending_preferences.dart';
+import 'package:foodscan/pages/food_preferences/widgets/food_preference_attribute_row.dart';
+import 'package:foodscan/pages/food_preferences/widgets/food_preferences_search_bar.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_banner.dart';
 
 class AttributeGroupPage extends StatefulWidget {
   const AttributeGroupPage({

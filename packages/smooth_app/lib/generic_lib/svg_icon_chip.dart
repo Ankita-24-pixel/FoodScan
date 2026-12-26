@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/cards/category_cards/svg_cache.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/cards/category_cards/svg_cache.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class SvgIconChip extends StatelessWidget {
   const SvgIconChip(this.iconUrl, {required this.height});

@@ -4,9 +4,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/family_member.dart';
-import 'package:smooth_app/services/family_product_assessment.dart';
-import 'package:smooth_app/services/groq_family_explanation.dart';
+import 'package:foodscan/data_models/family_member.dart';
+import 'package:foodscan/services/family_product_assessment.dart';
+import 'package:foodscan/services/groq_family_explanation.dart';
 
 void main() {
   const FamilyProductAssessment assessment = FamilyProductAssessment(

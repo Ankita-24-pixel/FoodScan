@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/family_member.dart';
-import 'package:smooth_app/data_models/family_profiles.dart';
+import 'package:foodscan/data_models/family_member.dart';
+import 'package:foodscan/data_models/family_profiles.dart';
 
 Future<void> openFamilyMembers(BuildContext context) =>
     Navigator.of(context, rootNavigator: true).push<void>(

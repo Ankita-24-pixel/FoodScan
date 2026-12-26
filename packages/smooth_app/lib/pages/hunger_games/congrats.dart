@@ -3,16 +3,16 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/user_management_provider.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_simple_button.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/generic_lib/loading_dialog.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/user_management/login_page.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_animations.dart';
+import 'package:foodscan/data_models/user_management_provider.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_simple_button.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/generic_lib/loading_dialog.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/user_management/login_page.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_animations.dart';
 
 typedef AnonymousAnnotationList = Map<String, InsightAnnotation>;
 

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/price_button.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/price_button.dart';
 
 /// Price Count display.
 class PriceCountWidget extends StatelessWidget {

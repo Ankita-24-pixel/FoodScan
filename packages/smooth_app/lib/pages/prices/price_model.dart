@@ -3,14 +3,14 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_add_other_price.dart';
-import 'package:smooth_app/background/background_task_add_price.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_parameters.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
-import 'package:smooth_app/pages/prices/price_amount_model.dart';
-import 'package:smooth_app/pages/prices/price_meta_product.dart';
+import 'package:foodscan/background/background_task_add_other_price.dart';
+import 'package:foodscan/background/background_task_add_price.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_parameters.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
+import 'package:foodscan/pages/prices/price_amount_model.dart';
+import 'package:foodscan/pages/prices/price_meta_product.dart';
 
 /// Price Model (checks and background task call) for price adding.
 class PriceModel with ChangeNotifier {

@@ -6,8 +6,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:integration_test/integration_test.dart';
 import 'package:scanner_shared/scanner_shared.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:smooth_app/helpers/entry_points_helper.dart';
-import 'package:smooth_app/main.dart' as app;
+import 'package:foodscan/helpers/entry_points_helper.dart';
+import 'package:foodscan/main.dart' as app;
 
 Future<void> _initScreenshot(
   final IntegrationTestWidgetsFlutterBinding binding,

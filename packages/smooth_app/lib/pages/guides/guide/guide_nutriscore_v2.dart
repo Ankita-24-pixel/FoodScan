@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:smooth_app/cards/category_cards/svg_cache.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_content.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_footer.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_header.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/cards/category_cards/svg_cache.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/guides/helpers/guides_content.dart';
+import 'package:foodscan/pages/guides/helpers/guides_footer.dart';
+import 'package:foodscan/pages/guides/helpers/guides_header.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class GuideNutriscoreV2 extends StatelessWidget {
   const GuideNutriscoreV2({super.key});

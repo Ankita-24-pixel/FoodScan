@@ -3,21 +3,21 @@ import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/helpers/collections_helper.dart';
-import 'package:smooth_app/helpers/text_input_formatters_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/nutrition_page/nutrition_page.dart';
-import 'package:smooth_app/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
-import 'package:smooth_app/pages/product/owner_field_info.dart';
-import 'package:smooth_app/pages/product/simple_input_number_field.dart';
-import 'package:smooth_app/pages/text_field_helper.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/widgets/smooth_dropdown.dart';
-import 'package:smooth_app/widgets/smooth_explanation_banner.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/helpers/collections_helper.dart';
+import 'package:foodscan/helpers/text_input_formatters_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/nutrition_page/nutrition_page.dart';
+import 'package:foodscan/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
+import 'package:foodscan/pages/product/owner_field_info.dart';
+import 'package:foodscan/pages/product/simple_input_number_field.dart';
+import 'package:foodscan/pages/text_field_helper.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/widgets/smooth_dropdown.dart';
+import 'package:foodscan/widgets/smooth_explanation_banner.dart';
 
 class NutrientRow extends StatefulWidget {
   const NutrientRow({
@@ -144,6 +144,7 @@ class _NutrientRowState extends State<NutrientRow>
                       widget.orderedNutrient,
                       widget.position,
                       widget.isLast,
+                      widget.nutritionContainer,
                     ),
                   ),
                 ),
@@ -246,6 +247,7 @@ class _NutrientValueCell extends StatelessWidget {
     this.orderedNutrient,
     this.position,
     this.isLast,
+    this.nutritionContainer,
   );
 
   final TextEditingControllerWithHistory controller;
@@ -253,6 +255,7 @@ class _NutrientValueCell extends StatelessWidget {
   final OrderedNutrient orderedNutrient;
   final int position;
   final bool isLast;
+  final NutritionContainerHelper nutritionContainer;
 
   @override
   Widget build(BuildContext context) {
@@ -303,6 +306,18 @@ class _NutrientValueCell extends StatelessWidget {
                       ),
                     ),
                   ),
+                  if (nutrient != null &&
+                      nutritionContainer.isPreparedValue(nutrient))
+                    const Padding(
+                      padding: EdgeInsetsDirectional.only(
+                        start: VERY_SMALL_SPACE,
+                        bottom: VERY_SMALL_SPACE,
+                      ),
+                      child: Text(
+                        'As Prepared',
+                        style: TextStyle(fontSize: 12.0),
+                      ),
+                    ),
                   DecoratedBox(
                     decoration: BoxDecoration(
                       color: controller.isSet

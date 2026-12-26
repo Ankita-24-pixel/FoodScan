@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_map/flutter_map.dart';
 import 'package:latlong2/latlong.dart';
-import 'package:smooth_app/data_models/location_osm_type_extension.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/data_models/location_osm_type_extension.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 /// Page that displays a map centered on a location.
 class LocationMapPage extends StatelessWidget {

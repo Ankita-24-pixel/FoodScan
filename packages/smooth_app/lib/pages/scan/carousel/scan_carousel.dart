@@ -2,14 +2,14 @@ import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:scanner_shared/scanner_shared.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_error.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_loading.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_not_found.dart';
-import 'package:smooth_app/data_models/continuous_scan_model.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/scan/carousel/main_card/scan_main_card.dart';
-import 'package:smooth_app/pages/scan/carousel/scan_carousel_manager.dart';
-import 'package:smooth_app/pages/scan/scan_product_card_loader.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_error.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_loading.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_not_found.dart';
+import 'package:foodscan/data_models/continuous_scan_model.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/scan/carousel/main_card/scan_main_card.dart';
+import 'package:foodscan/pages/scan/carousel/scan_carousel_manager.dart';
+import 'package:foodscan/pages/scan/scan_product_card_loader.dart';
 
 class ScanPageCarousel extends StatefulWidget {
   const ScanPageCarousel({this.onPageChangedTo});

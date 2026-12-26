@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/cards/category_cards/asset_cache_helper.dart';
-import 'package:smooth_app/cards/category_cards/svg_async_asset.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/edit_new_packagings_helper.dart';
-import 'package:smooth_app/pages/product/explanation_widget.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_text_field.dart';
-import 'package:smooth_app/pages/product/simple_input_number_field.dart';
+import 'package:foodscan/cards/category_cards/asset_cache_helper.dart';
+import 'package:foodscan/cards/category_cards/svg_async_asset.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/edit_new_packagings_helper.dart';
+import 'package:foodscan/pages/product/explanation_widget.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_text_field.dart';
+import 'package:foodscan/pages/product/simple_input_number_field.dart';
 
 /// Edit display of a single [ProductPackaging] component.
 class EditNewPackagingsComponent extends StatefulWidget {

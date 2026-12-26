@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 /// Common search app bar title.
 class SearchAppBarTitle extends StatelessWidget {

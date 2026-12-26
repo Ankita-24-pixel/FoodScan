@@ -2,13 +2,13 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/app_bars/app_bar_background.dart';
-import 'package:smooth_app/generic_lib/widgets/app_bars/app_bar_constanst.dart';
-import 'package:smooth_app/generic_lib/widgets/app_bars/search_bottom_bar.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/widgets/app_bars/app_bar_background.dart';
+import 'package:foodscan/generic_lib/widgets/app_bars/app_bar_constanst.dart';
+import 'package:foodscan/generic_lib/widgets/app_bars/search_bottom_bar.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
 
 class ProfileAppBar extends StatefulWidget {
   const ProfileAppBar({

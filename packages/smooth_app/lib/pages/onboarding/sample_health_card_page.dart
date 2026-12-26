@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/onboarding/knowledge_panel_page_template.dart';
-import 'package:smooth_app/pages/onboarding/onboarding_flow_navigator.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/onboarding/knowledge_panel_page_template.dart';
+import 'package:foodscan/pages/onboarding/onboarding_flow_navigator.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 class SampleHealthCardPage extends StatelessWidget {
   const SampleHealthCardPage(this._localDatabase, this.backgroundColor);

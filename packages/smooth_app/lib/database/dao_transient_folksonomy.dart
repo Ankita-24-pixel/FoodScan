@@ -1,8 +1,8 @@
 import 'dart:convert';
 
 import 'package:hive/hive.dart';
-import 'package:smooth_app/database/abstract_dao.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_operation.dart';
+import 'package:foodscan/database/abstract_dao.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_operation.dart';
 
 class DaoTransientFolksonomy extends AbstractDao {
   DaoTransientFolksonomy(super.localDatabase);

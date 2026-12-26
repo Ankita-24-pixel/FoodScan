@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/cards/category_cards/abstract_cache.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/cards/category_cards/abstract_cache.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class SimplifiedKnowledgePanelTitleCard extends StatelessWidget {
   const SimplifiedKnowledgePanelTitleCard({

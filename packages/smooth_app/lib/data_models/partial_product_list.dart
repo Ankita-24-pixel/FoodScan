@@ -1,4 +1,4 @@
-import 'package:smooth_app/data_models/product_list.dart';
+import 'package:foodscan/data_models/product_list.dart';
 
 /// List of [Product]s out of partial results (e.g. paged results).
 class PartialProductList {

@@ -2,8 +2,8 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/abstract_sql_dao.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/database/abstract_sql_dao.dart';
+import 'package:foodscan/database/local_database.dart';
 import 'package:sqflite/sqflite.dart';
 
 class DaoFolksonomy extends AbstractSqlDao {

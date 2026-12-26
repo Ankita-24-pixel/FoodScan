@@ -3410,7 +3410,7 @@ abstract class AppLocalizations {
   /// Hint popup indicating the card is clickable during onboarding
   ///
   /// In en, this message translates to:
-  /// **'Your can tap on any part of the card to get more details about what you see. Try it now!'**
+  /// **'You can tap on any part of the card.'**
   String get hint_knowledge_panel_message;
 
   /// Title for the camera permission's page (onboarding)

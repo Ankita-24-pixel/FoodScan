@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/homepage/body/homepage_list_title.dart';
-import 'package:smooth_app/pages/homepage/body/homepage_scanned_list.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/homepage/body/homepage_list_title.dart';
+import 'package:foodscan/pages/homepage/body/homepage_scanned_list.dart';
 
 class HomePageMostScannedProducts extends StatelessWidget {
   const HomePageMostScannedProducts({super.key});

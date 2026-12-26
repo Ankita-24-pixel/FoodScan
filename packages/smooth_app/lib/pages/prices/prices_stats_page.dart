@@ -3,13 +3,13 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 class PricesStatsPage extends StatefulWidget {
   const PricesStatsPage();

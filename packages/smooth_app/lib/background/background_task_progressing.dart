@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task_paged.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/background/background_task_paged.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Abstract background task with work in progress actions.
 abstract class BackgroundTaskProgressing extends BackgroundTaskPaged {

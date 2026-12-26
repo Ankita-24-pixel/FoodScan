@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/cards/category_cards/svg_cache.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/svg_icon_chip.dart';
-import 'package:smooth_app/helpers/score_card_helper.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme.dart';
+import 'package:foodscan/cards/category_cards/svg_cache.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/svg_icon_chip.dart';
+import 'package:foodscan/helpers/score_card_helper.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme.dart';
 
 enum CardEvaluation {
   UNKNOWN(backgroundColor: GREY_COLOR, textColor: PRIMARY_GREY_COLOR),

@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/onboarding_loader.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/onboarding/onboarding_flow_navigator.dart';
-import 'package:smooth_app/pages/onboarding/v2/onboarding_bottom_hills.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/data_models/onboarding_loader.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/onboarding/onboarding_flow_navigator.dart';
+import 'package:foodscan/pages/onboarding/v2/onboarding_bottom_hills.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 /// Onboarding page: "reinvention"
 class OnboardingHomePage extends StatelessWidget {

@@ -1,5 +1,5 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/query/product_query.dart';
 
 const int MIN_QUERY_LENGTH = 2;
 

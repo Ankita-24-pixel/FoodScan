@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/helpers/physics.dart';
+import 'package:foodscan/helpers/physics.dart';
 
 class SmoothHorizontalList extends StatefulWidget {
   const SmoothHorizontalList({

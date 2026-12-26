@@ -2,9 +2,9 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_card.dart';
-import 'package:smooth_app/pages/product/product_page/widgets/product_page_title.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_card.dart';
+import 'package:foodscan/pages/product/product_page/widgets/product_page_title.dart';
 
 class KnowledgePanelGroupCard extends StatelessWidget {
   const KnowledgePanelGroupCard({

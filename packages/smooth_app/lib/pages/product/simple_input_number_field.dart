@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/text_input_formatters_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/text_input_formatters_helper.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Simple input text field, for numbers.
 class SimpleInputNumberField extends StatelessWidget {

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
 
 class HideableContainer extends StatefulWidget {
   const HideableContainer({required this.child, super.key});

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/widgets/smooth_banner.dart';
-import 'package:smooth_app/widgets/widget_height.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/widgets/smooth_banner.dart';
+import 'package:foodscan/widgets/widget_height.dart';
 
 /// Icon to display when the product field value is "producer provided".
 const IconData _ownerFieldIconData = Icons.factory;

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/dao_product_last_access.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/product/common/product_loading_status.dart';
-import 'package:smooth_app/query/barcode_product_query.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/dao_product_last_access.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/product/common/product_loading_status.dart';
+import 'package:foodscan/query/barcode_product_query.dart';
 
 /// Model for product database get and refresh.
 class ProductModel with ChangeNotifier {

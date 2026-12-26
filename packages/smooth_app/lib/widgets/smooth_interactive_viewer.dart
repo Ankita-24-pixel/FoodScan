@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
 
 /// A custom [InteractiveViewer] with a double-tap zoom in/out animation.
 class SmoothInteractiveViewer extends StatefulWidget {

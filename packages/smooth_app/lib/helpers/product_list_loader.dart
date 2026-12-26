@@ -1,10 +1,10 @@
 import 'package:flutter/widgets.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
 
 class ProductListLoader extends StatefulWidget {
   const ProductListLoader({

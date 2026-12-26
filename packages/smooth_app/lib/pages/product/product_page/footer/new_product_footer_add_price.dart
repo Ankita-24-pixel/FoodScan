@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/price_meta_product.dart';
-import 'package:smooth_app/pages/prices/product_price_add_page.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/price_meta_product.dart';
+import 'package:foodscan/pages/prices/product_price_add_page.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ProductFooterAddPriceButton extends StatelessWidget {
   const ProductFooterAddPriceButton();

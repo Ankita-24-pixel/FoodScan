@@ -2,9 +2,9 @@ import 'dart:async';
 import 'dart:ui';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/pages/prices/price_category_repository.dart';
-import 'package:smooth_app/pages/prices/price_label_repository.dart';
-import 'package:smooth_app/pages/prices/price_origin_repository.dart';
+import 'package:foodscan/pages/prices/price_category_repository.dart';
+import 'package:foodscan/pages/prices/price_label_repository.dart';
+import 'package:foodscan/pages/prices/price_origin_repository.dart';
 
 /// Localization helper for prices, managing static cache and downloads.
 class PriceL10nHelper {

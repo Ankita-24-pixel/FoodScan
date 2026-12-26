@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/pages/product/edit_language_tabbar.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/pages/product/edit_language_tabbar.dart';
 
 class EditOcrTabBar extends StatelessWidget implements PreferredSizeWidget {
   const EditOcrTabBar({

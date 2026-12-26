@@ -8,21 +8,21 @@ import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:path/path.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_crop_result.dart';
-import 'package:smooth_app/background/background_task_barcode.dart';
-import 'package:smooth_app/background/background_task_price.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/background_task_refresh_later.dart';
-import 'package:smooth_app/background/background_task_upload.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/data_models/up_to_date_changes.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/image_compute_container.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_helper.dart';
-import 'package:smooth_app/pages/image_crop_page.dart';
-import 'package:smooth_app/pages/prices/eraser_model.dart';
-import 'package:smooth_app/pages/prices/eraser_painter.dart';
+import 'package:foodscan/background/background_crop_result.dart';
+import 'package:foodscan/background/background_task_barcode.dart';
+import 'package:foodscan/background/background_task_price.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/background_task_refresh_later.dart';
+import 'package:foodscan/background/background_task_upload.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/data_models/up_to_date_changes.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/image_compute_container.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_helper.dart';
+import 'package:foodscan/pages/image_crop_page.dart';
+import 'package:foodscan/pages/prices/eraser_model.dart';
+import 'package:foodscan/pages/prices/eraser_painter.dart';
 
 /// Background task about product image upload.
 class BackgroundTaskImage extends BackgroundTaskUpload {

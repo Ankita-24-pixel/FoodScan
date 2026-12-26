@@ -1,15 +1,15 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/html/smooth_html_widget.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/table/scrollable_table_widget.dart';
-import 'package:smooth_app/widgets/text/text_extensions.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/html/smooth_html_widget.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/table/scrollable_table_widget.dart';
+import 'package:foodscan/widgets/text/text_extensions.dart';
 
 /// Card that displays a Knowledge Panel _Text_ element.
 class KnowledgePanelTextCard extends StatelessWidget {

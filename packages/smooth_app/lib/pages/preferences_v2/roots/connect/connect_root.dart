@@ -1,20 +1,20 @@
-﻿import 'package:device_info_plus/device_info_plus.dart';
+import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_email_sender/flutter_email_sender.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:package_info_plus/package_info_plus.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/helpers/user_feedback_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences_v2/cards/preference_card.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/connect/send_email_dialog.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/url_preference_tile.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/helpers/user_feedback_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences_v2/cards/preference_card.dart';
+import 'package:foodscan/pages/preferences_v2/roots/connect/send_email_dialog.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/url_preference_tile.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/services/smooth_services.dart';
 
 class ConnectRoot extends PreferencesRoot {
   const ConnectRoot({required super.title});

@@ -1,5 +1,6 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/family_member.dart';
+import 'package:foodscan/data_models/family_member.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 enum FamilySuitability { suitable, limitOrAvoid, unknown }
 
@@ -52,17 +53,11 @@ class FamilyProductAssessor {
         ingredients.any(tags.contains) ||
         RegExp(pattern, caseSensitive: false).hasMatch(ingredientText);
     double? value(Nutrient nutrient) {
-      final double? number = product.nutriments?.getValue(
-        nutrient,
-        PerSize.oneHundredGrams,
-      );
-      return number != null && number.isFinite && number >= 0 ? number : null;
+      return NutritionalValueResolver.value(product, nutrient);
     }
 
     final double? sugar = value(Nutrient.sugars);
-    final double? salt =
-        value(Nutrient.salt) ??
-        (value(Nutrient.sodium) == null ? null : value(Nutrient.sodium)! * 2.5);
+    final double? salt = NutritionalValueResolver.resolveSalt(product)?.value;
     final double? saturates = value(Nutrient.saturatedFat);
     final bool drink = categories.contains('en:beverages');
     final String basis = drink ? '100 ml' : '100 g';

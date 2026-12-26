@@ -3,15 +3,15 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/github_contributors_model.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_simple_button.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/helpers/global_vars.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/data_models/github_contributors_model.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_simple_button.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/helpers/global_vars.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 class ContributeUIHelper {
   const ContributeUIHelper._();

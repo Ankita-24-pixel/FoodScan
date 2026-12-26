@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_details.dart';
-import 'package:smooth_app/background/background_task_hunger_games.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/helpers/collections_helper.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/input/unfocus_field_when_tap_outside.dart';
-import 'package:smooth_app/pages/product/common/product_buttons.dart';
-import 'package:smooth_app/pages/product/may_exit_page_helper.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_widget.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/will_pop_scope.dart';
+import 'package:foodscan/background/background_task_details.dart';
+import 'package:foodscan/background/background_task_hunger_games.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/helpers/collections_helper.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/input/unfocus_field_when_tap_outside.dart';
+import 'package:foodscan/pages/product/common/product_buttons.dart';
+import 'package:foodscan/pages/product/may_exit_page_helper.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_widget.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/will_pop_scope.dart';
 
 /// Simple input page: we have a list of terms, we add, we remove, we save.
 class SimpleInputPage extends StatefulWidget {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:sliver_tools/sliver_tools.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/v2/smooth_topbar2.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/v2/smooth_topbar2.dart';
 
 class SmoothScaffold2 extends StatefulWidget {
   const SmoothScaffold2({

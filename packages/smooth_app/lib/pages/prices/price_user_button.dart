@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/lazy_counter.dart';
-import 'package:smooth_app/pages/prices/get_prices_model.dart';
-import 'package:smooth_app/pages/prices/price_button.dart';
-import 'package:smooth_app/pages/prices/prices_page.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/lazy_counter.dart';
+import 'package:foodscan/pages/prices/get_prices_model.dart';
+import 'package:foodscan/pages/prices/price_button.dart';
+import 'package:foodscan/pages/prices/prices_page.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Widget that displays a user, for Prices.
 class PriceUserButton extends StatelessWidget {

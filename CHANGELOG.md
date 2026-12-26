@@ -1,5 +1,25 @@
 # Changelog
 
+## Unreleased
+
+### Bug Fixes
+
+- Corrected the onboarding knowledge-panel hint from “Your can…” to “You can…”.
+- Changed the first-run default country to India (`IN`) while preserving saved user country preferences.
+- Added a centralized resolver for Open Food Facts As Sold/As Prepared nutritional values.
+- Prepared-only nutrients now work in family health checks, front-of-pack warnings, nutrition display, comparison, and portion calculations.
+- Added salt/sodium conversion handling that keeps the same preparation state.
+- Added Open Food Facts response parsing for prepared nutrient keys and local-cache preservation.
+- Added the `As Prepared` label to nutrition editor values that came from prepared data.
+- Added resolver regression coverage, including barcode `8901058000290`.
+
+### Validation
+
+- India first-run default and saved-country preservation tests passed.
+- 35 targeted resolver, family assessment, and nutrition badge tests passed.
+- Flutter analysis completed with no issues in the changed files.
+- All changed Dart files passed formatting checks.
+
 ## [4.23.0](https://github.com/openfoodfacts/smooth-app/compare/v4.22.3...v4.23.0) (2026-01-05)
 
 

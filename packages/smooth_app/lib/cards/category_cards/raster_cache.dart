@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/cards/category_cards/abstract_cache.dart';
-import 'package:smooth_app/cards/category_cards/asset_cache_helper.dart';
-import 'package:smooth_app/cards/category_cards/raster_async_asset.dart';
+import 'package:foodscan/cards/category_cards/abstract_cache.dart';
+import 'package:foodscan/cards/category_cards/asset_cache_helper.dart';
+import 'package:foodscan/cards/category_cards/raster_async_asset.dart';
 
 /// Widget that displays a png/jpeg from network (and cache while waiting).
 class RasterCache extends AbstractCache {

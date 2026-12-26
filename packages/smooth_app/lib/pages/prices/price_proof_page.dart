@@ -3,22 +3,22 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/picture_not_found.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/price_count_widget.dart';
-import 'package:smooth_app/pages/prices/price_model.dart';
-import 'package:smooth_app/pages/prices/product_price_add_page.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/pages/product/helpers/pinch_to_zoom_indicator.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_interactive_viewer.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/picture_not_found.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/price_count_widget.dart';
+import 'package:foodscan/pages/prices/price_model.dart';
+import 'package:foodscan/pages/prices/product_price_add_page.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/pages/product/helpers/pinch_to_zoom_indicator.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_interactive_viewer.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 /// Full page display of a proof.
 class PriceProofPage extends StatefulWidget {

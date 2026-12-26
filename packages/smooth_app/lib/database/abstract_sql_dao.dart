@@ -1,4 +1,4 @@
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// DAO abstraction for SQL.
 abstract class AbstractSqlDao {

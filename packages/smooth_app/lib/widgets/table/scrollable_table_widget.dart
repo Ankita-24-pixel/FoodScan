@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/table/smooth_table_cell.dart';
-import 'package:smooth_app/widgets/table/table_extractor.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/table/smooth_table_cell.dart';
+import 'package:foodscan/widgets/table/table_extractor.dart';
 
 /// Scrollable table widget, roughly computed from an HTML table.
 class ScrollableTableWidget extends StatefulWidget {

@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/ordered_nutrients_cache.dart';
-import 'package:smooth_app/pages/product/portion_helper.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_circle.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/ordered_nutrients_cache.dart';
+import 'package:foodscan/pages/product/portion_helper.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_circle.dart';
 
 /// Displays a portion size selector and a "compute!" button; results as dialog.
 class PortionCalculator extends StatefulWidget {
@@ -193,10 +193,6 @@ class _PortionCalculatorState extends State<PortionCalculator> {
   /// Computes all the nutrients with a portion factor, and displays a dialog.
   Future<void> _computeAndShow() async {
     final AppLocalizations appLocalizations = AppLocalizations.of(context);
-    if (widget.product.nutriments == null) {
-      _onComputationError();
-      return;
-    }
     final OrderedNutrientsCache? cache = await OrderedNutrientsCache.getCache(
       context,
       widget.product.productType,
@@ -212,7 +208,7 @@ class _PortionCalculatorState extends State<PortionCalculator> {
     final int quantity = int.parse(_quantityController.text);
     final PortionHelper helper = PortionHelper(
       cache.orderedNutrients.nutrients,
-      widget.product.nutriments!,
+      widget.product,
       quantity,
     );
     if (helper.isEmpty) {

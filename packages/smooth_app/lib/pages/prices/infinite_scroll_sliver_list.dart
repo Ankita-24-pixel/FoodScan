@@ -2,10 +2,10 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:sliver_tools/sliver_tools.dart';
-import 'package:smooth_app/generic_lib/empty_screen_layout.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/infinite_scroll_manager.dart';
+import 'package:foodscan/generic_lib/empty_screen_layout.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/infinite_scroll_manager.dart';
 
 /// A generic stateful widget for infinite scrolling lists that works with InfiniteScrollManager.
 class InfiniteScrollSliverList<T> extends StatefulWidget {

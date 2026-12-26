@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_list_attributes_card.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_provider.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/folksonomy/product_folksonomy_explainer.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_list_attributes_card.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_provider.dart';
+import 'package:foodscan/pages/product/product_page/tabs/folksonomy/product_folksonomy_explainer.dart';
 
 class ProductFolksonomyTab extends StatelessWidget {
   const ProductFolksonomyTab(this.product);

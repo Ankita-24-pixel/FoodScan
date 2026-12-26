@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/helpers/string_extension.dart';
+import 'package:foodscan/helpers/string_extension.dart';
 
 class Languages {
   factory Languages() {

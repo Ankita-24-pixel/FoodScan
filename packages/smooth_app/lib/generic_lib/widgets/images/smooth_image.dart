@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/picture_not_found.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_app_logo.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/widgets/picture_not_found.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_app_logo.dart';
 
 /// Container to display a product image on a product card.
 ///

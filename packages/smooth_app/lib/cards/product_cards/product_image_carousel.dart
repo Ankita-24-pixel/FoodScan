@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/cards/data_cards/product_image_carousel_item.dart';
-import 'package:smooth_app/data_models/product_image_data.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/cards/data_cards/product_image_carousel_item.dart';
+import 'package:foodscan/data_models/product_image_data.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Carousel of product images.
 class ProductImageCarousel extends StatelessWidget {

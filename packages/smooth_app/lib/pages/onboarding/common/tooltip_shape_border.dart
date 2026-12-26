@@ -1,5 +1,5 @@
 import 'package:flutter/widgets.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
 
 class TooltipShapeBorder extends ShapeBorder {
   const TooltipShapeBorder({

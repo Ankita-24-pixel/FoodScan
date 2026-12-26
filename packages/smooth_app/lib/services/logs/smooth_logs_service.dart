@@ -1,5 +1,5 @@
-import 'package:smooth_app/services/logs/smooth_log_levels.dart';
-import 'package:smooth_app/services/smooth_service.dart';
+import 'package:foodscan/services/logs/smooth_log_levels.dart';
+import 'package:foodscan/services/smooth_service.dart';
 
 /// Please use this file for import statements, as it allows to easily change
 /// the logging solution

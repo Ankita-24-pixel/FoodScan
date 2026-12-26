@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
 
 /// Card that displays a Knowledge Panel _Image_ element.
 class KnowledgePanelImageCard extends StatelessWidget {

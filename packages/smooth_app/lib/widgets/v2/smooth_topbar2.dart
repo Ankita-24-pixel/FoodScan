@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/num_utils.dart';
-import 'package:smooth_app/pages/product/product_type_extensions.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/v2/smooth_leading_button.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/num_utils.dart';
+import 'package:foodscan/pages/product/product_type_extensions.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/v2/smooth_leading_button.dart';
 import 'package:vector_graphics/vector_graphics.dart';
 
 class SmoothTopBar2 extends StatefulWidget implements PreferredSizeWidget {

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 /// The default Material-style Autocomplete options.
 ///

@@ -1,14 +1,14 @@
 import 'package:flutter/painting.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/query/search_products_manager.dart';
+import 'package:foodscan/background/background_task.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/query/search_products_manager.dart';
 
 /// Background task about downloading products to translate.
 class BackgroundTaskLanguageRefresh extends BackgroundTask {

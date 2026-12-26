@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task.dart';
-import 'package:smooth_app/background/background_task_progressing.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/background_task_top_barcodes.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/background/work_type.dart';
-import 'package:smooth_app/database/dao_work_barcode.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/background/background_task.dart';
+import 'package:foodscan/background/background_task_progressing.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/background_task_top_barcodes.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/background/work_type.dart';
+import 'package:foodscan/database/dao_work_barcode.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 /// Main background task about pre-downloading top n products for offline usage.
 class BackgroundTaskOffline extends BackgroundTaskProgressing {

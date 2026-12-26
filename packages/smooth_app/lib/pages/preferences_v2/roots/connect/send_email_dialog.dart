@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 class SendEmailDialog extends StatelessWidget {
   const SendEmailDialog({required this.recipient, super.key});

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_large_button_with_icon.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/add_product/price_add_product_action.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_large_button_with_icon.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/add_product/price_add_product_action.dart';
 
 /// Card where the user can input a price product: type the barcode or scan.
 class PriceAddProductCard extends StatelessWidget {

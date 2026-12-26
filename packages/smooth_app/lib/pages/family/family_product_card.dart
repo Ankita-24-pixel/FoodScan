@@ -1,11 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/family_member.dart';
-import 'package:smooth_app/data_models/family_profiles.dart';
-import 'package:smooth_app/pages/family/family_members_page.dart';
-import 'package:smooth_app/services/family_product_assessment.dart';
-import 'package:smooth_app/services/groq_family_explanation.dart';
+import 'package:foodscan/data_models/family_member.dart';
+import 'package:foodscan/data_models/family_profiles.dart';
+import 'package:foodscan/pages/family/family_members_page.dart';
+import 'package:foodscan/services/family_product_assessment.dart';
+import 'package:foodscan/services/groq_family_explanation.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 Color _color(FamilySuitability status) => switch (status) {
@@ -396,25 +397,32 @@ class _FamilyLabelFacts extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     double? value(Nutrient nutrient) {
-      final double? number = product.nutriments?.getValue(
-        nutrient,
-        PerSize.oneHundredGrams,
-      );
-      return number != null && number.isFinite && number >= 0 ? number : null;
+      return NutritionalValueResolver.value(product, nutrient);
     }
 
-    final double? sodium = value(Nutrient.sodium);
-    final double? salt =
-        value(Nutrient.salt) ?? (sodium == null ? null : sodium * 2.5);
+    final double? salt = NutritionalValueResolver.resolveSalt(product)?.value;
     String grams(double? number) =>
         number == null ? 'not provided' : '${number.toStringAsFixed(2)} g';
     final bool drink =
         product.categoriesTags?.contains('en:beverages') ?? false;
+    final bool usesPreparedValues =
+        NutritionalValueResolver.resolve(product, Nutrient.sugars)?.source ==
+            NutritionalValueSource.asPrepared ||
+        NutritionalValueResolver.resolveSalt(product)?.source ==
+            NutritionalValueSource.asPrepared ||
+        NutritionalValueResolver.resolve(
+              product,
+              Nutrient.saturatedFat,
+            )?.source ==
+            NutritionalValueSource.asPrepared;
+    final String sourceLabel = usesPreparedValues
+        ? 'as prepared where As Sold values are unavailable'
+        : 'as sold';
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: <Widget>[
         Text(
-          'Label per ${drink ? '100 ml' : '100 g'} · as sold',
+          'Label per ${drink ? '100 ml' : '100 g'} · $sourceLabel',
           style: Theme.of(context).textTheme.labelLarge,
         ),
         Text(

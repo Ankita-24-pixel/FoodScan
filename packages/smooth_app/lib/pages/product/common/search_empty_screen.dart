@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/pages/product/common/search_app_bar_title.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/pages/product/common/search_app_bar_title.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 class SearchEmptyScreen extends StatelessWidget {
   const SearchEmptyScreen({

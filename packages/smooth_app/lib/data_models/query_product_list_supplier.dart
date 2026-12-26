@@ -1,8 +1,8 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/data_models/product_list_supplier.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/data_models/product_list_supplier.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/dao_product_list.dart';
 
 /// [ProductListSupplier] with a server query flavor
 class QueryProductListSupplier extends ProductListSupplier {

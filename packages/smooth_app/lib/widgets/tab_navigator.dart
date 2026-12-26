@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/history_page.dart';
-import 'package:smooth_app/pages/homepage/homepage.dart';
-import 'package:smooth_app/pages/page_manager.dart';
-import 'package:smooth_app/pages/preferences_v2/preferences_page.dart';
-import 'package:smooth_app/pages/scan/scan_page.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/history_page.dart';
+import 'package:foodscan/pages/homepage/homepage.dart';
+import 'package:foodscan/pages/page_manager.dart';
+import 'package:foodscan/pages/preferences_v2/preferences_page.dart';
+import 'package:foodscan/pages/scan/scan_page.dart';
 
 class TabNavigator extends StatelessWidget {
   const TabNavigator({

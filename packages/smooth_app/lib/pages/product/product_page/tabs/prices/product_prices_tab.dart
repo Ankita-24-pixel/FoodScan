@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/get_prices_model.dart';
-import 'package:smooth_app/pages/prices/price_meta_product.dart';
-import 'package:smooth_app/pages/prices/prices_page.dart';
-import 'package:smooth_app/pages/prices/product_price_add_page.dart';
-import 'package:smooth_app/pages/prices/product_price_refresher.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/prices/product_prices_counter.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/prices/product_prices_explainer.dart';
-import 'package:smooth_app/pages/product/product_page/widgets/product_page_entry.dart';
-import 'package:smooth_app/pages/product/product_page/widgets/product_page_title.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/get_prices_model.dart';
+import 'package:foodscan/pages/prices/price_meta_product.dart';
+import 'package:foodscan/pages/prices/prices_page.dart';
+import 'package:foodscan/pages/prices/product_price_add_page.dart';
+import 'package:foodscan/pages/prices/product_price_refresher.dart';
+import 'package:foodscan/pages/product/product_page/tabs/prices/product_prices_counter.dart';
+import 'package:foodscan/pages/product/product_page/tabs/prices/product_prices_explainer.dart';
+import 'package:foodscan/pages/product/product_page/widgets/product_page_entry.dart';
+import 'package:foodscan/pages/product/product_page/widgets/product_page_title.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
 
 class ProductPricesTab extends StatelessWidget {
   const ProductPricesTab(this.product);

@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
-import 'package:smooth_app/pages/onboarding/currency_selector_helper.dart';
-import 'package:smooth_app/pages/prices/price_model.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
+import 'package:foodscan/pages/onboarding/currency_selector_helper.dart';
+import 'package:foodscan/pages/prices/price_model.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 /// Helper around price/proof adding pages.
 class PriceAddHelper {

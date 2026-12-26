@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/faq_root.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences_v2/roots/faq_root.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Projects with specific preferences.
 enum PreferencesPageProjects {

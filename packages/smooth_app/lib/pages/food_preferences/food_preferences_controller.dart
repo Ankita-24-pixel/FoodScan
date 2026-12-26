@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
 
 class FoodPreferencesController extends ChangeNotifier {
   FoodPreferencesController({

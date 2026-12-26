@@ -4,13 +4,13 @@ import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/html/smooth_html_widget.dart';
-import 'package:smooth_app/helpers/html_extension.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/themes/smooth_theme.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/html/smooth_html_widget.dart';
+import 'package:foodscan/helpers/html_extension.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/themes/smooth_theme.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 /// Cells with a lot of text can get very large, we don't want to allocate
 /// most of [availableWidth] to columns with large cells. So we cap the cell length

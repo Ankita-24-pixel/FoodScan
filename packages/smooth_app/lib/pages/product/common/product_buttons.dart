@@ -1,6 +1,6 @@
 import 'package:flutter/widgets.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/widgets/v2/smooth_buttons_bar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/widgets/v2/smooth_buttons_bar.dart';
 
 /// A button bar containing two actions : Save and Cancel
 /// To ensure a fully working scroll, please set the [fixKeyboard] attribute in

@@ -5,19 +5,19 @@ import 'package:crop_image/crop_image.dart';
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_upload.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/dao_int.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_large_button_with_icon.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_helper.dart';
-import 'package:smooth_app/pages/crop_parameters.dart';
-import 'package:smooth_app/pages/image_crop_page.dart';
-import 'package:smooth_app/pages/prices/price_add_helper.dart';
-import 'package:smooth_app/pages/prices/price_model.dart';
+import 'package:foodscan/background/background_task_upload.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/dao_int.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_large_button_with_icon.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_helper.dart';
+import 'package:foodscan/pages/crop_parameters.dart';
+import 'package:foodscan/pages/image_crop_page.dart';
+import 'package:foodscan/pages/prices/price_add_helper.dart';
+import 'package:foodscan/pages/prices/price_model.dart';
 
 /// Card that displays the bulk proof button for price adding.
 class PriceBulkProofCard extends StatefulWidget {

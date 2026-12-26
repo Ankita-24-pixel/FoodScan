@@ -2,11 +2,11 @@ import 'dart:async';
 import 'dart:ui';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/prices/get_prices_model.dart';
-import 'package:smooth_app/pages/product/common/loading_status.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/prices/get_prices_model.dart';
+import 'package:foodscan/pages/product/common/loading_status.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Async refresh of the prices of a product, with several loading phases.
 class ProductPriceRefresher {

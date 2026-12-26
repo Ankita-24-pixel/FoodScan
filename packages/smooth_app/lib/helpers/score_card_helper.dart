@@ -1,6 +1,6 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/cards/data_cards/score_card.dart';
-import 'package:smooth_app/helpers/attributes_card_helper.dart';
+import 'package:foodscan/cards/data_cards/score_card.dart';
+import 'package:foodscan/helpers/attributes_card_helper.dart';
 
 CardEvaluation getCardEvaluationFromAttribute(Attribute attribute) {
   return getAttributeEvaluation(attribute).getCardEvaluation();

@@ -2,8 +2,9 @@ import 'package:collection/collection.dart';
 import 'package:flutter/foundation.dart';
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 /// Nutrition data, for nutrient order and conversions.
 class NutritionContainerHelper extends ChangeNotifier {
@@ -15,9 +16,7 @@ class NutritionContainerHelper extends ChangeNotifier {
         PerSize.fromOffTag(product.nutrimentDataPer) ?? PerSize.oneHundredGrams;
     _loadNutrients(orderedNutrients.nutrients);
     _loadUnits();
-    if (product.nutriments != null) {
-      _loadValues(product.nutriments!);
-    }
+    _loadValues(product, product.nutriments ?? Nutriments.empty());
     setServingText(product.servingSize);
     _initialNoNutritionData = _noNutritionData =
         product.noNutritionData ?? false;
@@ -55,6 +54,8 @@ class NutritionContainerHelper extends ChangeNotifier {
 
   /// Nutrients added by the end-user.
   final Set<Nutrient> _added = <Nutrient>{};
+  final Set<Nutrient> _preparedValues = <Nutrient>{};
+  final Set<Nutrient> _editedPreparedValues = <Nutrient>{};
 
   late String servingSize;
 
@@ -174,6 +175,10 @@ class NutritionContainerHelper extends ChangeNotifier {
     final Nutriments nutriments = Nutriments.empty();
     for (final MapEntry<Nutrient, double?> entry in _values.entries) {
       final Nutrient nutrient = entry.key;
+      if (_preparedValues.contains(nutrient) &&
+          !_editedPreparedValues.contains(nutrient)) {
+        continue;
+      }
       final double? value = entry.value;
       nutriments.setValue(
         nutrient,
@@ -187,12 +192,22 @@ class NutritionContainerHelper extends ChangeNotifier {
   /// Returns the stored product nutrient's value.
   double? getValue(final Nutrient nutrient) => _values[nutrient];
 
+  bool isPreparedValue(final Nutrient nutrient) =>
+      _preparedValues.contains(nutrient);
+
   /// Stores the text from the end-user input.
   void setNutrientValueText(
     final Nutrient nutrient,
     final String? text,
     final NumberFormat numberFormat,
   ) {
+    final double? originalValue = _values[nutrient];
+    final String? originalText = originalValue == null
+        ? null
+        : numberFormat.format(originalValue);
+    if (_preparedValues.contains(nutrient) && text != originalText) {
+      _editedPreparedValues.add(nutrient);
+    }
     num? value;
     if (text?.isNotEmpty == true) {
       try {
@@ -337,14 +352,37 @@ class NutritionContainerHelper extends ChangeNotifier {
   /// Loads product nutrients into a map.
   ///
   /// Needs nutrients and units to be loaded first.
-  void _loadValues(final Nutriments nutriments) {
+  void _loadValues(final Product product, final Nutriments nutriments) {
     for (final OrderedNutrient orderedNutrient in _nutrients) {
       final Nutrient nutrient = getNutrient(orderedNutrient)!;
       final Unit unit = getUnit(nutrient);
+      ResolvedNutritionalValue? resolved = NutritionalValueResolver.resolve(
+        product,
+        nutrient,
+        perSize: _perSize,
+      );
+      bool energyFromKcal = false;
+      if (nutrient == Nutrient.energyKJ && resolved == null) {
+        resolved = NutritionalValueResolver.resolve(
+          product,
+          Nutrient.energyKCal,
+          perSize: _perSize,
+        );
+        energyFromKcal = resolved != null;
+      }
+      if (resolved?.source == NutritionalValueSource.asPrepared) {
+        _preparedValues.add(nutrient);
+      }
       final double? value = convertWeightFromG(
         nutrient == Nutrient.energyKJ
-            ? nutriments.getComputedKJ(_perSize)?.roundToDouble()
-            : nutriments.getValue(nutrient, _perSize),
+            ? resolved == null
+                  ? nutriments.getComputedKJ(_perSize)?.roundToDouble()
+                  : energyFromKcal
+                  ? NutrimentsHelper.fromKCalToKJ(
+                      resolved.value,
+                    ).roundToDouble()
+                  : resolved.value.roundToDouble()
+            : resolved?.value,
         unit,
       );
       if (value != null) {

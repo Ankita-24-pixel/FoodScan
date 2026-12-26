@@ -2,10 +2,10 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:share_plus/share_plus.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
 
 class GuidesFooter extends StatelessWidget {
   const GuidesFooter({required this.shareUrl, this.shareMessage, super.key});

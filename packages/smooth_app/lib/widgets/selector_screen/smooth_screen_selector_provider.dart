@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
 
 /// A provider with 4 states:
 /// * [PreferencesSelectorInitialState]: initial state, no value

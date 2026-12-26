@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_autosize_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_expanded_card.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_autosize_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_expanded_card.dart';
 
 Future<void> showKnowledgePanelSquareModalSheet(
   BuildContext context, {

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/for_me/attributes/product_for_me_attributes.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/for_me/score/product_for_me_score.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/for_me/score/product_for_me_score_error.dart';
-import 'package:smooth_app/pages/product/product_type_extensions.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_page/tabs/for_me/attributes/product_for_me_attributes.dart';
+import 'package:foodscan/pages/product/product_page/tabs/for_me/score/product_for_me_score.dart';
+import 'package:foodscan/pages/product/product_page/tabs/for_me/score/product_for_me_score_error.dart';
+import 'package:foodscan/pages/product/product_type_extensions.dart';
 
 class ProductForMeTab extends StatelessWidget {
   const ProductForMeTab({super.key});

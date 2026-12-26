@@ -1,25 +1,25 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/data_cards/score_card.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_action_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_group_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_image_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_square/knowledge_panel_square_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_table_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_text_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_title_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_world_map_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/new_knowledge_panel_title_card.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_dev_mode.dart';
-import 'package:smooth_app/pages/product/add_nutrition_button.dart';
-import 'package:smooth_app/pages/product/add_ocr_button.dart';
-import 'package:smooth_app/pages/product/product_field_editor.dart';
-import 'package:smooth_app/services/smooth_services.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
+import 'package:foodscan/cards/data_cards/score_card.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_action_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_group_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_image_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_square/knowledge_panel_square_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_table_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_text_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_title_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_world_map_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/new_knowledge_panel_title_card.dart';
+import 'package:foodscan/pages/preferences/user_preferences_dev_mode.dart';
+import 'package:foodscan/pages/product/add_nutrition_button.dart';
+import 'package:foodscan/pages/product/add_ocr_button.dart';
+import 'package:foodscan/pages/product/product_field_editor.dart';
+import 'package:foodscan/services/smooth_services.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
 
 /// "Knowledge Panel" builder
 class KnowledgePanelsBuilder {

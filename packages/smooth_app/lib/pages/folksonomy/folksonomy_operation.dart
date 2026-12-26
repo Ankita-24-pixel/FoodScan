@@ -1,5 +1,5 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_provider.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_provider.dart';
 
 class FolksonomyOperation {
   FolksonomyOperation({

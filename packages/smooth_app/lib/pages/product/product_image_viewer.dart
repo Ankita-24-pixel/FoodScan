@@ -2,20 +2,20 @@ import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:photo_view/photo_view.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/data_models/product_image_data.dart';
-import 'package:smooth_app/data_models/up_to_date_mixin.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/database/transient_file.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/languages_selector.dart';
-import 'package:smooth_app/generic_lib/widgets/picture_not_found.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/image_crop_page.dart';
-import 'package:smooth_app/pages/product/product_image_button.dart';
-import 'package:smooth_app/resources/app_animations.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/data_models/product_image_data.dart';
+import 'package:foodscan/data_models/up_to_date_mixin.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/database/transient_file.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/widgets/languages_selector.dart';
+import 'package:foodscan/generic_lib/widgets/picture_not_found.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/image_crop_page.dart';
+import 'package:foodscan/pages/product/product_image_button.dart';
+import 'package:foodscan/resources/app_animations.dart';
 
 /// Displays a full-screen image with an "edit" floating button.
 class ProductImageViewer extends StatefulWidget {

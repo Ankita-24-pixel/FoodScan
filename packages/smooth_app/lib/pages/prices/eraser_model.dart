@@ -1,6 +1,6 @@
 import 'package:crop_image/crop_image.dart';
 import 'package:flutter/rendering.dart';
-import 'package:smooth_app/pages/crop_helper.dart';
+import 'package:foodscan/pages/crop_helper.dart';
 
 /// Model about the eraser tool: coordinate computations.
 class EraserModel {

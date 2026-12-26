@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/widgets/app_bars/logged_in/statistics_cards/app_bar_statistics_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/lazy_counter.dart';
-import 'package:smooth_app/pages/prices/price_user_button.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
+import 'package:foodscan/generic_lib/widgets/app_bars/logged_in/statistics_cards/app_bar_statistics_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/lazy_counter.dart';
+import 'package:foodscan/pages/prices/price_user_button.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
 
 class PricesStatisticsCard extends StatelessWidget {
   const PricesStatisticsCard({required this.userId, super.key});

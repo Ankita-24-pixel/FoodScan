@@ -2,11 +2,11 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
 
 class ProductListHelper {
   const ProductListHelper({required this.list, required this.localDatabase});

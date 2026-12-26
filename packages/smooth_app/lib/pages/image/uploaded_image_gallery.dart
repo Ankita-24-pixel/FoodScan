@@ -3,19 +3,19 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/dao_int.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_page.dart';
-import 'package:smooth_app/pages/crop_parameters.dart';
-import 'package:smooth_app/pages/image/product_image_widget.dart';
-import 'package:smooth_app/pages/image_crop_page.dart';
-import 'package:smooth_app/pages/product_crop_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/database/dao_int.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_page.dart';
+import 'package:foodscan/pages/crop_parameters.dart';
+import 'package:foodscan/pages/image/product_image_widget.dart';
+import 'package:foodscan/pages/image_crop_page.dart';
+import 'package:foodscan/pages/product_crop_helper.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 /// Gallery of all images already uploaded, about a given product.
 class UploadedImageGallery extends StatelessWidget {

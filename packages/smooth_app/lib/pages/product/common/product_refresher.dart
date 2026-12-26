@@ -6,20 +6,21 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_folksonomy.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/dao_folksonomy.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/generic_lib/loading_dialog.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/user_management/login_page.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/query/search_products_manager.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/background/background_task_folksonomy.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/dao_folksonomy.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/generic_lib/loading_dialog.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/user_management/login_page.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/query/search_products_manager.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 /// Refreshes a product on the BE then on the local database.
 class ProductRefresher {
@@ -189,18 +190,49 @@ class ProductRefresher {
               .getUnwantedIngredientTags();
 
       final OpenFoodFactsLanguage language = ProductQuery.getLanguage();
-      final ProductResultV3 result = await OpenFoodAPIClient.getProductV3(
-        getBarcodeQueryConfiguration(
-          barcode,
-          language,
-          unwantedIngredients: IngredientsUnwantedParameter(
-            unwantedIngredients,
-          ),
-        ),
+      final ProductQueryConfiguration configuration =
+          getBarcodeQueryConfiguration(
+            barcode,
+            language,
+            unwantedIngredients: IngredientsUnwantedParameter(
+              unwantedIngredients,
+            ),
+          );
+      final String response = await OpenFoodAPIClient.getProductString(
+        configuration,
         uriHelper: uriProductHelper,
         user: ProductQuery.getReadUser(),
       );
+      final Map<String, dynamic> json = HttpHelper().jsonDecode(
+        response.replaceAll('&quot;', r'\"'),
+      );
+      final Object? rawProduct = json['product'];
+      if (rawProduct is Map<String, dynamic>) {
+        final Map<String, dynamic> productJson = Map<String, dynamic>.of(
+          rawProduct,
+        );
+        final Object? rawNutriments = productJson['nutriments'];
+        if (rawNutriments is Map<String, dynamic>) {
+          productJson['nutriments'] =
+              NutritionalValueResolver.sanitizeAsSoldValues(rawNutriments);
+        }
+        json['product'] = productJson;
+      }
+      final ProductResultV3 result = ProductResultV3.fromJson(json);
       if (result.product != null) {
+        if (rawProduct is Map<String, dynamic>) {
+          final Object? rawNutriments = rawProduct['nutriments'];
+          NutritionalValueResolver.attachPreparedValues(
+            result.product!,
+            rawNutriments is Map<String, dynamic> ? rawNutriments : null,
+            preparedPer: rawProduct['nutrition_data_prepared_per'] as String?,
+          );
+        }
+        ProductHelper.removeImages(result.product!, language);
+        ProductHelper.createImageUrls(
+          result.product!,
+          uriHelper: uriProductHelper,
+        );
         await DaoProduct(
           localDatabase,
         ).put(result.product!, language, productType: productType);

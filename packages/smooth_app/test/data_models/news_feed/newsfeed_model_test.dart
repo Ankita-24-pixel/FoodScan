@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:smooth_app/data_models/news_feed/newsfeed_model.dart';
+import 'package:foodscan/data_models/news_feed/newsfeed_model.dart';
 
 AppNewsItem _newsItem({
   DateTime? endDate,

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:smooth_app/generic_lib/animations/smooth_reveal_animation.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/generic_lib/animations/smooth_reveal_animation.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 class _SwitchablePage extends StatefulWidget {
   const _SwitchablePage({this.delay = 0});

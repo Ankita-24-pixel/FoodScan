@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
 
 const String THEME_SYSTEM_DEFAULT = 'System Default';
 const String THEME_LIGHT = 'Light';

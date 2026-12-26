@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task_folksonomy.dart';
-import 'package:smooth_app/database/dao_folksonomy.dart';
-import 'package:smooth_app/database/dao_transient_folksonomy.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_operation.dart';
+import 'package:foodscan/background/background_task_folksonomy.dart';
+import 'package:foodscan/database/dao_folksonomy.dart';
+import 'package:foodscan/database/dao_transient_folksonomy.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_operation.dart';
 
 class FolksonomyProvider extends ValueNotifier<FolksonomyState> {
   FolksonomyProvider(this.barcode, this._localDatabase)

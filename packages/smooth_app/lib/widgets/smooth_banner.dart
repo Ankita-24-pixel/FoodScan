@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_close_button.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_close_button.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 class SmoothBanner extends StatelessWidget {
   const SmoothBanner({

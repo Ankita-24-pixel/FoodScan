@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 /// Type of "search products" action.
 enum SearchProductsType {
@@ -61,16 +62,72 @@ class SearchProductsManager {
     final Response response = await configuration.getResponse(user, uriHelper);
     TooManyRequestsException.check(response);
 
-    final SearchResult result = await compute(_decodeProducts, response.body);
+    final _DecodedProducts decoded = await compute(
+      _decodeProducts,
+      response.body,
+    );
+    final SearchResult result = decoded.result;
+    if (result.products != null) {
+      for (
+        int index = 0;
+        index < result.products!.length && index < decoded.prepared.length;
+        index++
+      ) {
+        final Map<String, dynamic>? rawNutrition = decoded.prepared[index];
+        if (rawNutrition != null) {
+          NutritionalValueResolver.attachPreparedValues(
+            result.products![index],
+            rawNutrition['nutriments'] as Map<String, dynamic>?,
+            preparedPer: rawNutrition['nutrition_data_prepared_per'] as String?,
+          );
+        }
+      }
+    }
     _removeImages(result, configuration);
     return result;
   }
 
-  static Future<SearchResult> _decodeProducts(
+  static Future<_DecodedProducts> _decodeProducts(
     final String responseBody,
-  ) async => SearchResult.fromJson(
-    HttpHelper().jsonDecode(_replaceQuotes(responseBody)),
-  );
+  ) async {
+    final Map<String, dynamic> json = HttpHelper().jsonDecode(
+      _replaceQuotes(responseBody),
+    );
+    final List<dynamic>? rawProducts = json['products'] as List<dynamic>?;
+    final List<Map<String, dynamic>?> prepared =
+        rawProducts
+            ?.map((dynamic item) {
+              if (item is! Map<String, dynamic>) {
+                return null;
+              }
+              final Object? rawNutriments = item['nutriments'];
+              return <String, dynamic>{
+                'nutriments': rawNutriments,
+                'nutrition_data_prepared_per':
+                    item['nutrition_data_prepared_per'],
+              };
+            })
+            .toList(growable: false) ??
+        <Map<String, dynamic>?>[];
+    if (rawProducts != null) {
+      json['products'] = rawProducts
+          .map((dynamic item) {
+            if (item is! Map<String, dynamic>) {
+              return item;
+            }
+            final Map<String, dynamic> product = Map<String, dynamic>.of(item);
+            final Object? rawNutriments = product['nutriments'];
+            if (rawNutriments is Map<String, dynamic>) {
+              product['nutriments'] =
+                  NutritionalValueResolver.sanitizeAsSoldValues(rawNutriments);
+            }
+            return product;
+          })
+          .toList(growable: false);
+    }
+    final SearchResult result = SearchResult.fromJson(json);
+    return _DecodedProducts(result, prepared);
+  }
 
   // TODO(monsieurtanuki): somehow move to/make public in off-dart
   static String _replaceQuotes(String str) {
@@ -92,4 +149,11 @@ class SearchProductsManager {
       });
     }
   }
+}
+
+class _DecodedProducts {
+  const _DecodedProducts(this.result, this.prepared);
+
+  final SearchResult result;
+  final List<Map<String, dynamic>?> prepared;
 }

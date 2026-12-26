@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/helpers/strings_helper.dart';
-import 'package:smooth_app/services/smooth_services.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/text/text_extensions.dart';
+import 'package:foodscan/helpers/strings_helper.dart';
+import 'package:foodscan/services/smooth_services.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/text/text_extensions.dart';
 
 class TextHighlighter extends StatelessWidget {
   const TextHighlighter({

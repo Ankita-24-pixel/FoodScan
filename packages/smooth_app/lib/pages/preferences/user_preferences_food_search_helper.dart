@@ -1,8 +1,8 @@
 import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_page.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/pages/preferences/user_preferences_page.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 /// Helper around looking for a term in the food attribute page.
 class UserPreferencesFoodSearchHelper {

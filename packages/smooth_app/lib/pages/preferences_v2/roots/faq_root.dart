@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/cards/category_cards/svg_cache.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/food_preferences/preferences_page_projects.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
-import 'package:smooth_app/pages/preferences_v2/cards/preference_card.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/url_preference_tile.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/cards/category_cards/svg_cache.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/food_preferences/preferences_page_projects.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
+import 'package:foodscan/pages/preferences_v2/cards/preference_card.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/url_preference_tile.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/theme_provider.dart';
 import 'package:vector_graphics/vector_graphics.dart';
 
 class FaqRoot extends PreferencesRoot {

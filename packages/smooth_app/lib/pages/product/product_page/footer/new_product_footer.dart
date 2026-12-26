@@ -2,26 +2,26 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_add_price.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_add_product_properties.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_add_to_lists.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_barcode.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_compare.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_data_contributor_guide.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_data_quality.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_edit.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_open_website.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_report.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_settings.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer_share.dart';
-import 'package:smooth_app/pages/product/product_page/new_product_page.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_add_price.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_add_product_properties.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_add_to_lists.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_barcode.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_compare.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_data_contributor_guide.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_data_quality.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_edit.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_open_website.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_report.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_settings.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer_share.dart';
+import 'package:foodscan/pages/product/product_page/new_product_page.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class ProductFooter extends StatelessWidget {
   const ProductFooter({

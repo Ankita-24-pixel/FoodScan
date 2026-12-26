@@ -1,22 +1,22 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/lazy_counter.dart';
-import 'package:smooth_app/pages/preferences/lazy_counter_widget.dart';
-import 'package:smooth_app/pages/preferences_v2/cards/preference_card.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/preferences_root.dart';
-import 'package:smooth_app/pages/preferences_v2/roots/prices_root.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/url_preference_tile.dart';
-import 'package:smooth_app/pages/product/common/product_query_page_helper.dart';
-import 'package:smooth_app/query/paged_product_query.dart';
-import 'package:smooth_app/query/paged_to_be_completed_product_query.dart';
-import 'package:smooth_app/query/paged_user_product_query.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/lazy_counter.dart';
+import 'package:foodscan/pages/preferences/lazy_counter_widget.dart';
+import 'package:foodscan/pages/preferences_v2/cards/preference_card.dart';
+import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
+import 'package:foodscan/pages/preferences_v2/roots/prices_root.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/url_preference_tile.dart';
+import 'package:foodscan/pages/product/common/product_query_page_helper.dart';
+import 'package:foodscan/query/paged_product_query.dart';
+import 'package:foodscan/query/paged_to_be_completed_product_query.dart';
+import 'package:foodscan/query/paged_user_product_query.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ContributionsRoot extends PreferencesRoot {
   const ContributionsRoot({required super.title});

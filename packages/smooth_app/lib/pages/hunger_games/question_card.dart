@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:smooth_app/cards/product_cards/product_title_card.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/hunger_games/question_image_thumbnail.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
+import 'package:foodscan/cards/product_cards/product_title_card.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/hunger_games/question_image_thumbnail.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
 
 /// Display of a Robotoff question text.
 class QuestionCard extends StatelessWidget {

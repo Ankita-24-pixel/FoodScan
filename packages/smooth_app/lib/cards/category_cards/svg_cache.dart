@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/cards/category_cards/abstract_cache.dart';
-import 'package:smooth_app/cards/category_cards/asset_cache_helper.dart';
-import 'package:smooth_app/cards/category_cards/svg_safe_network.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/cards/category_cards/abstract_cache.dart';
+import 'package:foodscan/cards/category_cards/asset_cache_helper.dart';
+import 'package:foodscan/cards/category_cards/svg_safe_network.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Widget that displays a svg from network (and cache while waiting).
 class SvgCache extends AbstractCache {

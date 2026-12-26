@@ -1,23 +1,23 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/transient_file.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/image_field_extension.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_parameters.dart';
-import 'package:smooth_app/pages/image/product_image_helper.dart';
-import 'package:smooth_app/pages/image/uploaded_image_gallery.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_languages_list.dart';
-import 'package:smooth_app/pages/product/owner_field_info.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/text/text_extensions.dart';
+import 'package:foodscan/database/transient_file.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/image_field_extension.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_parameters.dart';
+import 'package:foodscan/pages/image/product_image_helper.dart';
+import 'package:foodscan/pages/image/uploaded_image_gallery.dart';
+import 'package:foodscan/pages/preferences/user_preferences_languages_list.dart';
+import 'package:foodscan/pages/product/owner_field_info.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/text/text_extensions.dart';
 
 /// Full page display of a raw product image.
 class ProductImageOtherPage extends StatefulWidget {

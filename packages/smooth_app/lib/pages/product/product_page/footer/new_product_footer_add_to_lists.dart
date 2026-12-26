@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_list_helper.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_list_helper.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ProductFooterAddToListButton extends StatefulWidget {
   const ProductFooterAddToListButton();

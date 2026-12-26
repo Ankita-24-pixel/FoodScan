@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/product/attribute_icons.dart';
-import 'package:smooth_app/resources/app_icons.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/product/attribute_icons.dart';
+import 'package:foodscan/resources/app_icons.dart';
 
 extension AttributeExtensions on Attribute {
   Widget? getIcon({

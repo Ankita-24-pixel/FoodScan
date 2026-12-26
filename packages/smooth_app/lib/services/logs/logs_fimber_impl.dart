@@ -4,12 +4,12 @@ import 'package:fimber/fimber.dart';
 import 'package:flutter/foundation.dart';
 import 'package:path/path.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:smooth_app/services/logs/fimber/fimber_helper.dart';
-import 'package:smooth_app/services/logs/fimber/trees/debug_fimber_tree.dart';
-import 'package:smooth_app/services/logs/fimber/trees/file_fimber_tree.dart';
-import 'package:smooth_app/services/logs/fimber/trees/sentry_fimber_tree.dart';
-import 'package:smooth_app/services/logs/smooth_log_levels.dart';
-import 'package:smooth_app/services/logs/smooth_logs_service.dart';
+import 'package:foodscan/services/logs/fimber/fimber_helper.dart';
+import 'package:foodscan/services/logs/fimber/trees/debug_fimber_tree.dart';
+import 'package:foodscan/services/logs/fimber/trees/file_fimber_tree.dart';
+import 'package:foodscan/services/logs/fimber/trees/sentry_fimber_tree.dart';
+import 'package:foodscan/services/logs/smooth_log_levels.dart';
+import 'package:foodscan/services/logs/smooth_logs_service.dart';
 
 /// On debug builds: device logs + file (all levels)
 /// On release builds : device logs (only errors), Sentry (all levels) and

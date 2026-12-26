@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_found.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_template.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/common/product_loading_status.dart';
-import 'package:smooth_app/pages/product/common/product_model.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_found.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_template.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/common/product_loading_status.dart';
+import 'package:foodscan/pages/product/common/product_model.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 /// Widget for a [ProductList] item (simple product list)
 class ProductListItemSimple extends StatefulWidget {

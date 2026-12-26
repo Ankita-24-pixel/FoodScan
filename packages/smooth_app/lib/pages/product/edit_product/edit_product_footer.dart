@@ -1,19 +1,19 @@
 import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/helpers/num_utils.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer.dart';
-import 'package:smooth_app/resources/app_animations.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
-import 'package:smooth_app/widgets/widget_height.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/helpers/num_utils.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer.dart';
+import 'package:foodscan/resources/app_animations.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
+import 'package:foodscan/widgets/widget_height.dart';
 
 class EditProductFooter extends StatefulWidget {
   const EditProductFooter({required this.uploadIndicator, super.key});

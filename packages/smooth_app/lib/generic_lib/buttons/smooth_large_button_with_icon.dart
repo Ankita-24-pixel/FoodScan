@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_simple_button.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_simple_button.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
 
 class SmoothLargeButtonWithIcon extends StatelessWidget {
   const SmoothLargeButtonWithIcon({

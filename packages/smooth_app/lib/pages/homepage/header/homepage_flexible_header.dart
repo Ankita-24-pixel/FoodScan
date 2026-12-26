@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/helpers/num_utils.dart';
-import 'package:smooth_app/pages/homepage/header/homepage_header_bottom.dart';
-import 'package:smooth_app/pages/homepage/header/homepage_header_logo.dart';
-import 'package:smooth_app/pages/homepage/header/homepage_header_searchbar.dart';
-import 'package:smooth_app/pages/homepage/homepage.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/helpers/num_utils.dart';
+import 'package:foodscan/pages/homepage/header/homepage_header_bottom.dart';
+import 'package:foodscan/pages/homepage/header/homepage_header_logo.dart';
+import 'package:foodscan/pages/homepage/header/homepage_header_searchbar.dart';
+import 'package:foodscan/pages/homepage/homepage.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class HomePageFlexibleHeader extends StatelessWidget {
   const HomePageFlexibleHeader({super.key, this.footer});

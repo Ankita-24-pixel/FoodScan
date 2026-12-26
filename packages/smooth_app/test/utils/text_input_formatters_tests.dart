@@ -1,7 +1,7 @@
 import 'package:flutter/rendering.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:intl/intl.dart';
-import 'package:smooth_app/helpers/text_input_formatters_helper.dart';
+import 'package:foodscan/helpers/text_input_formatters_helper.dart';
 
 void main() {
   group('Replace separator', () {

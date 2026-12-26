@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/price_amount_field.dart';
-import 'package:smooth_app/pages/prices/price_amount_model.dart';
-import 'package:smooth_app/pages/prices/price_discount_type_widget.dart';
-import 'package:smooth_app/pages/prices/price_model.dart';
-import 'package:smooth_app/pages/prices/price_per_extension.dart';
-import 'package:smooth_app/pages/prices/price_product_list_tile.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_dropdown.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/price_amount_field.dart';
+import 'package:foodscan/pages/prices/price_amount_model.dart';
+import 'package:foodscan/pages/prices/price_discount_type_widget.dart';
+import 'package:foodscan/pages/prices/price_model.dart';
+import 'package:foodscan/pages/prices/price_per_extension.dart';
+import 'package:foodscan/pages/prices/price_product_list_tile.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_dropdown.dart';
 
 /// Card that displays the amounts (discounted or not) for price adding.
 class PriceAmountCardItem extends StatefulWidget {

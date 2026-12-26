@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/services/nutrition_badge_evaluator.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/services/nutrition_badge_evaluator.dart';
 
 class NutritionBadgeRow extends StatelessWidget {
   const NutritionBadgeRow({

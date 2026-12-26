@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart' hide Listener;
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
 
 class RobotoffSuggestionListItemButton extends StatefulWidget {
   const RobotoffSuggestionListItemButton({

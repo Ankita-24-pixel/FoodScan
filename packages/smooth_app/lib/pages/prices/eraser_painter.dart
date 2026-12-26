@@ -1,7 +1,7 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
-import 'package:smooth_app/pages/prices/eraser_model.dart';
+import 'package:foodscan/pages/prices/eraser_model.dart';
 
 /// Painter of the eraser tool: displaying thick lines.
 class EraserPainter extends CustomPainter {

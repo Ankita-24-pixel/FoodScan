@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/data_cards/score_card.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/helpers/score_card_helper.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_page.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels_builder.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/for_me/product_for_me_tab.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_circle.dart';
-import 'package:smooth_app/widgets/smooth_tabbar.dart';
+import 'package:foodscan/cards/data_cards/score_card.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/helpers/score_card_helper.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_page.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels_builder.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_page/tabs/for_me/product_for_me_tab.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_circle.dart';
+import 'package:foodscan/widgets/smooth_tabbar.dart';
 
 enum ProductPageHarcodedTabs {
   FOR_ME(key: 'for_me');

@@ -1,5 +1,6 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/services/nutrition_thresholds.dart';
+import 'package:foodscan/services/nutrition_thresholds.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 enum NutritionBadge {
   highSugar('assets/symbols/high_sugar.jpg'),
@@ -197,28 +198,14 @@ class NutritionBadgeEvaluator {
         );
 
   static double? _value(Product product, Nutrient nutrient) {
-    final double? value = product.nutriments?.getValue(
-      nutrient,
-      PerSize.oneHundredGrams,
-    );
-    return value != null && value.isFinite && value >= 0 ? value : null;
+    return NutritionalValueResolver.value(product, nutrient);
   }
 
   static double? _saltValue(Product product) {
-    final double? salt = _value(product, Nutrient.salt);
-    if (salt != null) {
-      return salt;
-    }
-    final double? sodium = _value(product, Nutrient.sodium);
-    return sodium == null ? null : sodium * NutritionThresholds.sodiumPerSalt;
+    return NutritionalValueResolver.resolveSalt(product)?.value;
   }
 
   static double? _sodiumValue(Product product) {
-    final double? sodium = _value(product, Nutrient.sodium);
-    if (sodium != null) {
-      return sodium;
-    }
-    final double? salt = _value(product, Nutrient.salt);
-    return salt == null ? null : salt / NutritionThresholds.sodiumPerSalt;
+    return NutritionalValueResolver.resolveSodium(product)?.value;
   }
 }

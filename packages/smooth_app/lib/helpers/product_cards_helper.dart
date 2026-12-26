@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_image_data.dart';
-import 'package:smooth_app/data_models/product_preferences.dart';
-import 'package:smooth_app/database/transient_file.dart';
-import 'package:smooth_app/generic_lib/buttons/smooth_large_button_with_icon.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/image_field_extension.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
+import 'package:foodscan/data_models/product_image_data.dart';
+import 'package:foodscan/data_models/product_preferences.dart';
+import 'package:foodscan/database/transient_file.dart';
+import 'package:foodscan/generic_lib/buttons/smooth_large_button_with_icon.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/image_field_extension.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
 
 SmoothAppBar buildEditProductAppBar({
   required final BuildContext context,

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
 
 /// Custom [ListTile] for attribute groups in preferences.
 class AttributeGroupListTile extends StatelessWidget {

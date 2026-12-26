@@ -2,10 +2,10 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/data_cards/score_card.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_title_card.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels_builder.dart';
+import 'package:foodscan/cards/data_cards/score_card.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_title_card.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels_builder.dart';
 
 class KnowledgePanelExpandedCard extends StatelessWidget {
   const KnowledgePanelExpandedCard({

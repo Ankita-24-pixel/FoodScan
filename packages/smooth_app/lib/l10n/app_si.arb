@@ -1,4 +1,4 @@
-﻿{
+{
   "app_name": "FoodScan",
   "open_prices": "විවෘත මිල ගණන්",
   "sep": "",
@@ -1382,7 +1382,7 @@
   "faq": "FAQ",
   "discover": "Discover",
   "how_to_contribute": "How to Contribute",
-  "hint_knowledge_panel_message": "Your can tap on any part of the card to get more details about what you see. Try it now!",
+  "hint_knowledge_panel_message": "You can tap on any part of the card.",
   "@hint_knowledge_panel_message": {
     "description": "Hint popup indicating the card is clickable during onboarding"
   },

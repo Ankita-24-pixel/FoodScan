@@ -3,16 +3,16 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_autocompleter.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_provider.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_text_field.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/v2/smooth_buttons_bar.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_autocompleter.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_provider.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_text_field.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/v2/smooth_buttons_bar.dart';
 
 class FolksonomyEditTagContent extends StatefulWidget {
   const FolksonomyEditTagContent({

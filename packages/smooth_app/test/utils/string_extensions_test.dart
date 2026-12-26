@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:smooth_app/helpers/string_extension.dart';
-import 'package:smooth_app/helpers/strings_helper.dart';
+import 'package:foodscan/helpers/string_extension.dart';
+import 'package:foodscan/helpers/strings_helper.dart';
 
 void main() {
   const String demoText = 'Sentence';

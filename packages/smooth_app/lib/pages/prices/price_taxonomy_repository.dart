@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Helper for tag localization using taxonomy.
 abstract class PriceTaxonomyRepository<T> {

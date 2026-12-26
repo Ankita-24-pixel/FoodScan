@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/animations/rive_animation_player.dart';
-import 'package:smooth_app/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_indicator_icon.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/generic_lib/animations/rive_animation_player.dart';
+import 'package:foodscan/generic_lib/bottom_sheets/smooth_bottom_sheet.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_indicator_icon.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 class PinchToZoomExplainer extends StatelessWidget {
   const PinchToZoomExplainer({this.backgroundColor, this.customBorder});

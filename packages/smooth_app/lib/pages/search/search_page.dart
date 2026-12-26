@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/pages/family/family_members_page.dart';
-import 'package:smooth_app/pages/product/common/search_helper.dart';
-import 'package:smooth_app/pages/product/common/search_preloaded_item.dart';
-import 'package:smooth_app/pages/search/search_app_bar.dart';
-import 'package:smooth_app/pages/search/search_field.dart';
-import 'package:smooth_app/pages/search/search_history_view.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
-import 'package:smooth_app/widgets/will_pop_scope.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/pages/family/family_members_page.dart';
+import 'package:foodscan/pages/product/common/search_helper.dart';
+import 'package:foodscan/pages/product/common/search_preloaded_item.dart';
+import 'package:foodscan/pages/search/search_app_bar.dart';
+import 'package:foodscan/pages/search/search_field.dart';
+import 'package:foodscan/pages/search/search_history_view.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
+import 'package:foodscan/widgets/will_pop_scope.dart';
 
 /// The [SearchPage] screen.
 /// It can opened directly with the [SearchPageExtra] constructor.

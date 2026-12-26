@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/get_prices_model.dart';
-import 'package:smooth_app/pages/prices/prices_page_header.dart';
-import 'package:smooth_app/pages/prices/product_prices_list.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
-import 'package:smooth_app/widgets/v2/smooth_leading_button.dart';
-import 'package:smooth_app/widgets/v2/smooth_scaffold2.dart';
-import 'package:smooth_app/widgets/v2/smooth_topbar2.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/get_prices_model.dart';
+import 'package:foodscan/pages/prices/prices_page_header.dart';
+import 'package:foodscan/pages/prices/product_prices_list.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
+import 'package:foodscan/widgets/v2/smooth_leading_button.dart';
+import 'package:foodscan/widgets/v2/smooth_scaffold2.dart';
+import 'package:foodscan/widgets/v2/smooth_topbar2.dart';
 
 /// Page that displays the latest prices according to a model.
 class PricesPage extends StatelessWidget {

@@ -1,21 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/country_selector/country.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/prices/emoji_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/autosize_text.dart';
-import 'package:smooth_app/widgets/selector_screen/smooth_screen_list_choice.dart';
-import 'package:smooth_app/widgets/selector_screen/smooth_screen_selector_provider.dart';
-import 'package:smooth_app/widgets/text/text_highlighter.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/country_selector/country.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/prices/emoji_helper.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/autosize_text.dart';
+import 'package:foodscan/widgets/selector_screen/smooth_screen_list_choice.dart';
+import 'package:foodscan/widgets/selector_screen/smooth_screen_selector_provider.dart';
+import 'package:foodscan/widgets/text/text_highlighter.dart';
 
 part 'country_selector_provider.dart';
 

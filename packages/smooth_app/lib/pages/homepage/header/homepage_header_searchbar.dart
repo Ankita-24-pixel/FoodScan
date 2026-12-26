@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/homepage/header/homepage_flexible_header.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
-import 'package:smooth_app/pages/product/product_page/new_product_header.dart';
-import 'package:smooth_app/pages/scan/carousel/main_card/top_card/scan_search_card.dart';
-import 'package:smooth_app/pages/search/search_field.dart';
-import 'package:smooth_app/pages/search/search_icon.dart';
-import 'package:smooth_app/pages/search/search_page.dart';
-import 'package:smooth_app/pages/search/search_product_helper.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/homepage/header/homepage_flexible_header.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
+import 'package:foodscan/pages/product/product_page/new_product_header.dart';
+import 'package:foodscan/pages/scan/carousel/main_card/top_card/scan_search_card.dart';
+import 'package:foodscan/pages/search/search_field.dart';
+import 'package:foodscan/pages/search/search_icon.dart';
+import 'package:foodscan/pages/search/search_page.dart';
+import 'package:foodscan/pages/search/search_product_helper.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class HomePageHeaderSearchBar extends StatelessWidget {
   const HomePageHeaderSearchBar({

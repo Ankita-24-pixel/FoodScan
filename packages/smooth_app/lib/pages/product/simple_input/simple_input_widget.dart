@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/helpers/collections_helper.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/owner_field_info.dart';
-import 'package:smooth_app/pages/product/simple_input/list/simple_input_list.dart';
-import 'package:smooth_app/pages/product/simple_input/list/suggestions/robotoff/robotoff_suggestions_list.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_text_field.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_explanation_banner.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/helpers/collections_helper.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/owner_field_info.dart';
+import 'package:foodscan/pages/product/simple_input/list/simple_input_list.dart';
+import 'package:foodscan/pages/product/simple_input/list/suggestions/robotoff/robotoff_suggestions_list.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_text_field.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_explanation_banner.dart';
 
 /// Simple input widget: we have a list of terms, we add, we remove.
 class SimpleInputWidget extends StatefulWidget {

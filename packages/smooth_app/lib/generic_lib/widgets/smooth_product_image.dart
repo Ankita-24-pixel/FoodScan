@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/database/transient_file.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/database/transient_file.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Main product image on a product card.
 class SmoothMainProductImage extends StatelessWidget {

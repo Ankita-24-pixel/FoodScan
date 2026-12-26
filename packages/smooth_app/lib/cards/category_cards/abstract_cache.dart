@@ -1,8 +1,8 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:smooth_app/cards/category_cards/null_cache.dart';
-import 'package:smooth_app/cards/category_cards/raster_cache.dart';
-import 'package:smooth_app/cards/category_cards/svg_cache.dart';
+import 'package:foodscan/cards/category_cards/null_cache.dart';
+import 'package:foodscan/cards/category_cards/raster_cache.dart';
+import 'package:foodscan/cards/category_cards/svg_cache.dart';
 
 /// Widget that displays an image from network (and cache while waiting).
 abstract class AbstractCache extends StatelessWidget {

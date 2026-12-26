@@ -7,11 +7,11 @@ import 'package:http/http.dart' as http;
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:path/path.dart';
 import 'package:path_provider/path_provider.dart';
-import 'package:smooth_app/data_models/news_feed/newsfeed_model.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_dev_mode.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/data_models/news_feed/newsfeed_model.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/pages/preferences/user_preferences_dev_mode.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 part 'newsfeed_json.dart';
 

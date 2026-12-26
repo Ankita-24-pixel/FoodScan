@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_barcode.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/robotoff_insight_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/background/background_task_barcode.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/robotoff_insight_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Background task about answering a hunger games question.
 class BackgroundTaskHungerGames extends BackgroundTaskBarcode {

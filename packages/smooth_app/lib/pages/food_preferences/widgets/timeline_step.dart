@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
 
 class TimelineStep extends StatelessWidget {
   const TimelineStep({required this.index, required this.text});

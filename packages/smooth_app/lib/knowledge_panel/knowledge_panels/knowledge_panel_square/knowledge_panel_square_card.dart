@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/knowledge_panel/knowledge_panels/knowledge_panel_square/knowledge_panel_square_item.dart';
+import 'package:foodscan/knowledge_panel/knowledge_panels/knowledge_panel_square/knowledge_panel_square_item.dart';
 
 class KnowledgePanelSquareCard extends StatelessWidget {
   const KnowledgePanelSquareCard({

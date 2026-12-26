@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/common/search_helper.dart';
-import 'package:smooth_app/pages/search/search_field.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/common/search_helper.dart';
+import 'package:foodscan/pages/search/search_field.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
 
 class FoodPreferencesSearchHelper extends SearchHelper {
   FoodPreferencesSearchHelper({this.onSearchChanged});

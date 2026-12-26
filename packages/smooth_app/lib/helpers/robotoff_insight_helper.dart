@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/dao_string_list_map.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/query/product_questions_query.dart';
+import 'package:foodscan/database/dao_string_list_map.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/query/product_questions_query.dart';
 
 class RobotoffInsightHelper {
   const RobotoffInsightHelper(this._localDatabase);

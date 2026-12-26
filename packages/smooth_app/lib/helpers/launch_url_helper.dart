@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:flutter/widgets.dart';
 import 'package:go_router/go_router.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class LaunchUrlHelper {

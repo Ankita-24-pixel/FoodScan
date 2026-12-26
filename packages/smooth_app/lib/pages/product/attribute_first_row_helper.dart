@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/widgets/svg_icon.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/pages/product/nutrition_page/nutrition_page_loader.dart';
-import 'package:smooth_app/pages/product/product_field_editor.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/generic_lib/widgets/svg_icon.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/pages/product/nutrition_page/nutrition_page_loader.dart';
+import 'package:foodscan/pages/product/product_field_editor.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
 
 class StringPair {
   const StringPair({required this.first, this.second});

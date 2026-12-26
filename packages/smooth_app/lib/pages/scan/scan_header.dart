@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/continuous_scan_model.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/personalized_ranking_page.dart';
-import 'package:smooth_app/pages/product/common/product_query_page_helper.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/data_models/continuous_scan_model.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/personalized_ranking_page.dart';
+import 'package:foodscan/pages/product/common/product_query_page_helper.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class ScanHeader extends StatefulWidget {
   const ScanHeader({super.key});

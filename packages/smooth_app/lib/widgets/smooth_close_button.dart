@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class SmoothCloseButton extends StatelessWidget {
   const SmoothCloseButton({

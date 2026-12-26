@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_dev_mode.dart';
-import 'package:smooth_app/pages/scan/carousel/scan_carousel_manager.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_navigation_bar.dart';
-import 'package:smooth_app/widgets/tab_navigator.dart';
-import 'package:smooth_app/widgets/will_pop_scope.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/preferences/user_preferences_dev_mode.dart';
+import 'package:foodscan/pages/scan/carousel/scan_carousel_manager.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_navigation_bar.dart';
+import 'package:foodscan/widgets/tab_navigator.dart';
+import 'package:foodscan/widgets/will_pop_scope.dart';
 
 enum BottomNavigationTab { Profile, Scan, HomePage, List }
 

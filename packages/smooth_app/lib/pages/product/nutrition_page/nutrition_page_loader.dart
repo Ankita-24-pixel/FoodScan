@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/pages/product/nutrition_page/nutrition_page.dart';
-import 'package:smooth_app/pages/product/ordered_nutrients_cache.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/pages/product/nutrition_page/nutrition_page.dart';
+import 'package:foodscan/pages/product/ordered_nutrients_cache.dart';
 
 class NutritionPageLoader {
   const NutritionPageLoader._();

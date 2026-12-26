@@ -1,8 +1,8 @@
 import 'package:flutter/foundation.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/pages/food_preferences/preferences_page_projects.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/pages/food_preferences/preferences_page_projects.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Manages pending (unsaved) food preference changes during the preferences wizard.
 ///

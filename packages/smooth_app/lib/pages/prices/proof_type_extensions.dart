@@ -1,7 +1,7 @@
 import 'package:flutter/widgets.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 /// Extensions on ProofType.
 extension ProofTypeExtension on ProofType {

@@ -2,8 +2,9 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/family_member.dart';
-import 'package:smooth_app/services/family_product_assessment.dart';
+import 'package:foodscan/data_models/family_member.dart';
+import 'package:foodscan/services/family_product_assessment.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 /// Optional wording assistance. Groq cannot change the local classification.
 class GroqFamilyExplanation {
@@ -71,18 +72,18 @@ class GroqFamilyExplanation {
                             product.productName ??
                             product.productNameInLanguages?.values.firstOrNull,
                         'nutrition_basis':
-                            'per 100 g or 100 ml as sold, not a prepared serving',
-                        'sugars_g': product.nutriments?.getValue(
+                            'per 100 g or 100 ml, using As Sold where valid '
+                            'and As Prepared only as fallback',
+                        'sugars_g': NutritionalValueResolver.value(
+                          product,
                           Nutrient.sugars,
-                          PerSize.oneHundredGrams,
                         ),
-                        'salt_g': product.nutriments?.getValue(
-                          Nutrient.salt,
-                          PerSize.oneHundredGrams,
-                        ),
-                        'saturated_fat_g': product.nutriments?.getValue(
+                        'salt_g': NutritionalValueResolver.resolveSalt(
+                          product,
+                        )?.value,
+                        'saturated_fat_g': NutritionalValueResolver.value(
+                          product,
                           Nutrient.saturatedFat,
-                          PerSize.oneHundredGrams,
                         ),
                       },
                   }),

@@ -1,4 +1,4 @@
-import 'package:smooth_app/services/logs/smooth_log_levels.dart';
+import 'package:foodscan/services/logs/smooth_log_levels.dart';
 
 extension LogLevelExtension on LogLevel {
   String get fimberLevel {

@@ -1,5 +1,5 @@
 import 'package:mockito/mockito.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/database/local_database.dart';
 
 class MockLocalDatabase extends Mock implements LocalDatabase {
   final Map<String, int?> _daoInt = <String, int?>{};

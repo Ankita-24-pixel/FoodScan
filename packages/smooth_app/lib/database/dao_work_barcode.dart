@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:smooth_app/database/abstract_sql_dao.dart';
-import 'package:smooth_app/database/bulk_manager.dart';
+import 'package:foodscan/database/abstract_sql_dao.dart';
+import 'package:foodscan/database/bulk_manager.dart';
 import 'package:sqflite/sqflite.dart';
 
 /// Work table that contains barcodes.

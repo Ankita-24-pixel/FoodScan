@@ -1,5 +1,5 @@
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:smooth_app/database/abstract_dao.dart';
+import 'package:foodscan/database/abstract_dao.dart';
 
 /// Where we store strings.
 ///

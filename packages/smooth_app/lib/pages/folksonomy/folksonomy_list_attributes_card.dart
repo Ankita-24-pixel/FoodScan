@@ -2,15 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_page.dart';
-import 'package:smooth_app/pages/folksonomy/folksonomy_provider.dart';
-import 'package:smooth_app/pages/product/product_page/widgets/product_page_table.dart';
-import 'package:smooth_app/pages/product/product_page/widgets/product_page_title.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_page.dart';
+import 'package:foodscan/pages/folksonomy/folksonomy_provider.dart';
+import 'package:foodscan/pages/product/product_page/widgets/product_page_table.dart';
+import 'package:foodscan/pages/product/product_page/widgets/product_page_title.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 import 'package:vector_graphics/vector_graphics.dart';
 
 class FolksonomyListAttributesCard extends StatelessWidget {

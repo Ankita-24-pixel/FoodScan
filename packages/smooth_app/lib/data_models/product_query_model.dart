@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/data_models/product_list_supplier.dart';
-import 'package:smooth_app/pages/product/common/loading_status.dart';
+import 'package:foodscan/data_models/product_list_supplier.dart';
+import 'package:foodscan/pages/product/common/loading_status.dart';
 
 class ProductQueryModel with ChangeNotifier {
   ProductQueryModel(this._supplier) {

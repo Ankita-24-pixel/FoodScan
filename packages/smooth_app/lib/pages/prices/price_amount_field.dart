@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_text_form_field.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/currency_extension.dart';
-import 'package:smooth_app/pages/prices/price_amount_model.dart';
-import 'package:smooth_app/pages/prices/price_model.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_text_form_field.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/currency_extension.dart';
+import 'package:foodscan/pages/prices/price_amount_model.dart';
+import 'package:foodscan/pages/prices/price_model.dart';
 
 /// Text field that displays a single amount for price adding.
 class PriceAmountField extends StatelessWidget {

@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:fimber/fimber.dart';
 import 'package:intl/intl.dart';
-import 'package:smooth_app/services/logs/fimber/trees/base_fimber_tree.dart';
+import 'package:foodscan/services/logs/fimber/trees/base_fimber_tree.dart';
 
 /// Single file fimber implementation
 /// When the maxDataSize is reached, half of the content is removed

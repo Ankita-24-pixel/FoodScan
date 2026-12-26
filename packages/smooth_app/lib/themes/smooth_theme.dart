@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/themes/color_provider.dart';
-import 'package:smooth_app/themes/color_schemes.dart';
-import 'package:smooth_app/themes/contrast_provider.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/themes/color_provider.dart';
+import 'package:foodscan/themes/color_schemes.dart';
+import 'package:foodscan/themes/contrast_provider.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 class SmoothTheme {
   const SmoothTheme._();

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/edit_image_button.dart';
-import 'package:smooth_app/pages/product/product_image_crop_button.dart';
-import 'package:smooth_app/pages/product/product_image_local_button.dart';
-import 'package:smooth_app/pages/product/product_image_server_button.dart';
-import 'package:smooth_app/pages/product/product_image_unselect_button.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/edit_image_button.dart';
+import 'package:foodscan/pages/product/product_image_crop_button.dart';
+import 'package:foodscan/pages/product/product_image_local_button.dart';
+import 'package:foodscan/pages/product/product_image_server_button.dart';
+import 'package:foodscan/pages/product/product_image_unselect_button.dart';
 
 /// Abstract Product Image Button.
 abstract class ProductImageButton extends StatelessWidget {

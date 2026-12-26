@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task_manager.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/background/background_task_manager.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Provides the most up-to-date local product data for a StatefulWidget.
 ///

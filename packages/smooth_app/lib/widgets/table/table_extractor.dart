@@ -1,7 +1,7 @@
 import 'package:html/dom.dart';
 import 'package:html/dom_parsing.dart';
 import 'package:html/parser.dart';
-import 'package:smooth_app/widgets/table/smooth_table_cell.dart';
+import 'package:foodscan/widgets/table/smooth_table_cell.dart';
 
 /// Extractor of an HTML table into a grid of cells.
 class TableExtractor extends TreeVisitor {

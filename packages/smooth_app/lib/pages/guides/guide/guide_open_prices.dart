@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_content.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_extra.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_footer.dart';
-import 'package:smooth_app/pages/guides/helpers/guides_header.dart';
-import 'package:smooth_app/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:smooth_app/pages/prices/product_price_add_page.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/guides/helpers/guides_content.dart';
+import 'package:foodscan/pages/guides/helpers/guides_extra.dart';
+import 'package:foodscan/pages/guides/helpers/guides_footer.dart';
+import 'package:foodscan/pages/guides/helpers/guides_header.dart';
+import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
+import 'package:foodscan/pages/prices/product_price_add_page.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 import 'package:vector_graphics/vector_graphics.dart';
 
 class GuideOpenPrices extends StatelessWidget {

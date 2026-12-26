@@ -1,6 +1,6 @@
-name: smooth_app
+name: foodscan
 description: The next generation of the FoodScan mobile app.
-version: 0.0.0+734
+version: 1.0.0+735
 publish_to: "none"
 
 environment:

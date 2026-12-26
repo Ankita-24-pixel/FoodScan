@@ -1,14 +1,14 @@
 import 'dart:async';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task_details.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_country_helper.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/background/background_task_details.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_country_helper.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Tool to update OxF data from Prices data.
 class PriceToOxF {

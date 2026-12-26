@@ -1,5 +1,5 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 /// Extensions on DiscountType.
 extension DiscountTypeExtension on DiscountType {

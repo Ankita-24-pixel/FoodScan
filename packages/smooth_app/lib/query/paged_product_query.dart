@@ -1,7 +1,7 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/query/search_products_manager.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/query/search_products_manager.dart';
 
 /// Paged product query (with [pageSize] and [pageNumber]).
 abstract class PagedProductQuery {

@@ -6,14 +6,14 @@ import 'package:go_router/go_router.dart';
 import 'package:http/http.dart' as http;
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:path/path.dart' as path_lib;
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/helpers/launch_url_helper.dart';
-import 'package:smooth_app/helpers/ui_helpers.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/services/smooth_services.dart';
-import 'package:smooth_app/widgets/smooth_floating_message.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/helpers/launch_url_helper.dart';
+import 'package:foodscan/helpers/ui_helpers.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/services/smooth_services.dart';
+import 'package:foodscan/widgets/smooth_floating_message.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// This screen is only used for deep links!

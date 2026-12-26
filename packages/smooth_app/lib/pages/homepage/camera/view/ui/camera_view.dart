@@ -4,18 +4,18 @@ import 'package:flutter/material.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:provider/provider.dart';
 import 'package:scanner_shared/scanner_shared.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_error.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_loading.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_card_not_found.dart';
-import 'package:smooth_app/data_models/continuous_scan_model.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/homepage/camera/view/ui/camera_overlay.dart';
-import 'package:smooth_app/pages/homepage/camera/view/ui/scanner_buttons_bar.dart';
-import 'package:smooth_app/pages/homepage/camera/view/ui/scanner_message_overlay.dart';
-import 'package:smooth_app/pages/homepage/homepage.dart';
-import 'package:smooth_app/pages/scan/carousel/scan_carousel.dart';
-import 'package:smooth_app/pages/scan/scan_product_card_loader.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_error.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_loading.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_card_not_found.dart';
+import 'package:foodscan/data_models/continuous_scan_model.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/homepage/camera/view/ui/camera_overlay.dart';
+import 'package:foodscan/pages/homepage/camera/view/ui/scanner_buttons_bar.dart';
+import 'package:foodscan/pages/homepage/camera/view/ui/scanner_message_overlay.dart';
+import 'package:foodscan/pages/homepage/homepage.dart';
+import 'package:foodscan/pages/scan/carousel/scan_carousel.dart';
+import 'package:foodscan/pages/scan/scan_product_card_loader.dart';
 
 class HomePageCameraView extends StatefulWidget {
   const HomePageCameraView({

@@ -3,7 +3,7 @@ import 'dart:convert';
 
 import 'package:hive/hive.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/abstract_dao.dart';
+import 'package:foodscan/database/abstract_dao.dart';
 
 /// Hive type adapter for [Product]
 class _ProductAdapter extends TypeAdapter<Product> {

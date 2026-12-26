@@ -6,15 +6,15 @@ import 'package:crop_image/crop_image.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_crop.dart';
-import 'package:smooth_app/background/background_task_image.dart';
-import 'package:smooth_app/data_models/continuous_scan_model.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/image_field_extension.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/crop_helper.dart';
-import 'package:smooth_app/pages/crop_parameters.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/background/background_task_crop.dart';
+import 'package:foodscan/background/background_task_image.dart';
+import 'package:foodscan/data_models/continuous_scan_model.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/image_field_extension.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/crop_helper.dart';
+import 'package:foodscan/pages/crop_parameters.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 /// Crop Helper for product images.
 abstract class ProductCropHelper extends CropHelper {

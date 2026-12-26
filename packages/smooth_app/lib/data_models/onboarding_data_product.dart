@@ -1,12 +1,12 @@
 import 'dart:convert';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/abstract_onboarding_data.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/duration_constants.dart';
-import 'package:smooth_app/helpers/app_helper.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/data_models/abstract_onboarding_data.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/duration_constants.dart';
+import 'package:foodscan/helpers/app_helper.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Helper around a product we download, store and reuse at onboarding.
 class OnboardingDataProduct extends AbstractOnboardingData<Product> {

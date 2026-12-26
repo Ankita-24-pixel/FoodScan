@@ -1,8 +1,8 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/helpers/attributes_card_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/for_me/attributes/filters/product_for_me_collection.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
+import 'package:foodscan/helpers/attributes_card_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/product_page/tabs/for_me/attributes/filters/product_for_me_collection.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
 
 /// Sort attributes into groups based on their evaluation.
 final class AttributesEvaluationCollector implements ForMeAttributesFilter {

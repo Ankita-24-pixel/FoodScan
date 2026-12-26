@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task_barcode.dart';
-import 'package:smooth_app/background/background_task_product_change.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/background_task_refresh_later.dart';
-import 'package:smooth_app/background/background_task_upload.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/database/transient_file.dart';
-import 'package:smooth_app/helpers/image_field_extension.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
+import 'package:foodscan/background/background_task_barcode.dart';
+import 'package:foodscan/background/background_task_product_change.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/background_task_refresh_later.dart';
+import 'package:foodscan/background/background_task_upload.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/database/transient_file.dart';
+import 'package:foodscan/helpers/image_field_extension.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
 
 /// Background task about unselecting a product image.
 class BackgroundTaskUnselect extends BackgroundTaskBarcode

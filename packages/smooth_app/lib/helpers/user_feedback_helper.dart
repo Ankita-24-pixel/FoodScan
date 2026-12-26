@@ -1,5 +1,5 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/query/product_query.dart';
 
 // ignore: avoid_classes_with_only_static_members
 class UserFeedbackHelper {

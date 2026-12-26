@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/hunger_games/question_image_full_page.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/hunger_games/question_image_full_page.dart';
 
 /// Thumbnail of a question image.
 class QuestionImageThumbnail extends StatelessWidget {

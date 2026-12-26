@@ -1,5 +1,5 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/database/transient_file.dart';
+import 'package:foodscan/database/transient_file.dart';
 
 class _ProductImageHelper {
   const _ProductImageHelper._();

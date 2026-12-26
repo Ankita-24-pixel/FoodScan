@@ -1,10 +1,10 @@
 import 'package:flutter/foundation.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/query/paged_user_product_query.dart';
-import 'package:smooth_app/query/product_query.dart';
-import 'package:smooth_app/query/search_products_manager.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/query/paged_user_product_query.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/query/search_products_manager.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 /// Lazy Counter, with a cached value stored locally, and a call to the server.
 abstract class LazyCounter {

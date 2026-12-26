@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:sliver_tools/sliver_tools.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/helpers/num_utils.dart';
-import 'package:smooth_app/widgets/widget_height.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/helpers/num_utils.dart';
+import 'package:foodscan/widgets/widget_height.dart';
 
 class SliverCardWithRoundedHeader extends StatefulWidget {
   const SliverCardWithRoundedHeader({

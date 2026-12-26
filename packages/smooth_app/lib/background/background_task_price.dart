@@ -2,13 +2,13 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/background/background_task.dart';
-import 'package:smooth_app/background/background_task_add_other_price.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/prices/price_to_oxf.dart';
-import 'package:smooth_app/pages/prices/product_price_refresher.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/background/background_task.dart';
+import 'package:foodscan/background/background_task_add_other_price.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/prices/price_to_oxf.dart';
+import 'package:foodscan/pages/prices/product_price_refresher.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Abstract background task about adding prices.
 abstract class BackgroundTaskPrice extends BackgroundTask {

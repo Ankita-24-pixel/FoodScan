@@ -1,10 +1,11 @@
 import 'dart:convert';
 
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/up_to_date_changes.dart';
-import 'package:smooth_app/data_models/up_to_date_interest.dart';
-import 'package:smooth_app/database/dao_transient_operation.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/data_models/up_to_date_changes.dart';
+import 'package:foodscan/data_models/up_to_date_interest.dart';
+import 'package:foodscan/database/dao_transient_operation.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 /// Provider that reflects all the user changes on [Product]s.
 class UpToDateProductProvider {
@@ -103,9 +104,13 @@ class UpToDateProductProvider {
       _changes.hasNotTerminatedOperations(barcode);
 
   // TODO(monsieurtanuki): move code to off-dart Product?
-  Product copy(final Product source) => Product.fromJson(
-    jsonDecode(jsonEncode(source.toJson())) as Map<String, dynamic>,
-  );
+  Product copy(final Product source) {
+    final Product product = Product.fromJson(
+      jsonDecode(jsonEncode(source.toJson())) as Map<String, dynamic>,
+    );
+    NutritionalValueResolver.copyPreparedValues(source, product);
+    return product;
+  }
 
   /// Adds a minimalist local change to pending ones.
   Future<void> addChange(

@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/dao_product.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_snackbar.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/personalized_ranking_page.dart';
-import 'package:smooth_app/pages/product/compare_products3_page.dart';
-import 'package:smooth_app/pages/product/ordered_nutrients_cache.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_menu_button.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/dao_product.dart';
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_snackbar.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/personalized_ranking_page.dart';
+import 'package:foodscan/pages/product/compare_products3_page.dart';
+import 'package:foodscan/pages/product/ordered_nutrients_cache.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_menu_button.dart';
 
 /// Popup menu item entries for the product list page, for selected items.
 enum ProductListItemPopupMenuEntry { compareSideBySide, rank, delete }

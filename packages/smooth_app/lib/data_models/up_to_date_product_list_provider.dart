@@ -1,7 +1,7 @@
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/data_models/up_to_date_interest.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/data_models/up_to_date_interest.dart';
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Provider that reflects the latest barcode lists on [ProductList]s.
 class UpToDateProductListProvider {

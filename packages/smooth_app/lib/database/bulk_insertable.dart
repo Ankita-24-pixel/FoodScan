@@ -1,4 +1,4 @@
-import 'package:smooth_app/database/bulk_manager.dart';
+import 'package:foodscan/database/bulk_manager.dart';
 
 /// Interface for bulk database inserts.
 ///

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/product_list.dart';
-import 'package:smooth_app/database/dao_product_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/pages/product/common/product_list_page.dart';
+import 'package:foodscan/data_models/product_list.dart';
+import 'package:foodscan/database/dao_product_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/pages/product/common/product_list_page.dart';
 
 class HistoryPage extends StatefulWidget {
   const HistoryPage();

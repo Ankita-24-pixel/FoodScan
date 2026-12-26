@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:smooth_app/data_models/family_profiles.dart';
+import 'package:foodscan/data_models/family_profiles.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();

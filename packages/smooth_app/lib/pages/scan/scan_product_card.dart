@@ -1,16 +1,16 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_base_card.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/data_models/product_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/helpers/product_compatibility_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
-import 'package:smooth_app/pages/product/product_page/new_product_header.dart';
-import 'package:smooth_app/pages/product/summary_card.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_base_card.dart';
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/data_models/product_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/helpers/product_compatibility_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
+import 'package:foodscan/pages/product/product_page/new_product_header.dart';
+import 'package:foodscan/pages/product/summary_card.dart';
 
 class ScanProductCardFound extends StatelessWidget {
   ScanProductCardFound({required this.product, required this.onRemoveProduct})

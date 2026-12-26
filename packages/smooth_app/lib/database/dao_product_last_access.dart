@@ -1,6 +1,6 @@
 import 'dart:async';
-import 'package:smooth_app/database/abstract_sql_dao.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/database/abstract_sql_dao.dart';
+import 'package:foodscan/database/local_database.dart';
 import 'package:sqflite/sqflite.dart';
 
 /// Table that stores the local last access timestamp for a product.

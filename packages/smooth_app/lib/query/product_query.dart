@@ -1,16 +1,14 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/dao_secured_string.dart';
-import 'package:smooth_app/database/dao_string.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/pages/preferences/country_selector/country.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_dev_mode.dart';
-import 'package:smooth_app/pages/product/product_type_extensions.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/dao_secured_string.dart';
+import 'package:foodscan/database/dao_string.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/pages/preferences/country_selector/country.dart';
+import 'package:foodscan/pages/preferences/user_preferences_dev_mode.dart';
+import 'package:foodscan/pages/product/product_type_extensions.dart';
 import 'package:uuid/uuid.dart';
 
 // ignore: avoid_classes_with_only_static_members
@@ -18,6 +16,7 @@ abstract class ProductQuery {
   const ProductQuery._();
 
   static const ProductQueryVersion productQueryVersion = ProductQueryVersion.v3;
+  static const OpenFoodFactsCountry defaultCountry = OpenFoodFactsCountry.INDIA;
 
   static late OpenFoodFactsCountry _country;
 
@@ -66,11 +65,7 @@ abstract class ProductQuery {
 
   /// Sets the global country for API queries: implicit choice at init time.
   static Future<void> initCountry(final UserPreferences userPreferences) async {
-    // not ideal, but we have many contributors monitoring France
-    const OpenFoodFactsCountry defaultCountry = OpenFoodFactsCountry.FRANCE;
-    final String? isoCode =
-        userPreferences.userCountryCode ??
-        PlatformDispatcher.instance.locale.countryCode?.toLowerCase();
+    final String? isoCode = userPreferences.userCountryCode;
     final OpenFoodFactsCountry country =
         OpenFoodFactsCountry.fromOffTag(isoCode) ?? defaultCountry;
     await _setCountry(userPreferences, country);

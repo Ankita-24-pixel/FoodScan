@@ -2,22 +2,22 @@ import 'package:flutter/material.dart';
 import 'package:matomo_tracker/matomo_tracker.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_back_button.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/locations/osm_location.dart';
-import 'package:smooth_app/pages/prices/price_add_helper.dart';
-import 'package:smooth_app/pages/prices/price_bulk_proof_card.dart';
-import 'package:smooth_app/pages/prices/price_currency_card.dart';
-import 'package:smooth_app/pages/prices/price_date_card.dart';
-import 'package:smooth_app/pages/prices/price_location_card.dart';
-import 'package:smooth_app/pages/prices/price_model.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/themes/smooth_theme_colors.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
-import 'package:smooth_app/widgets/smooth_app_bar.dart';
-import 'package:smooth_app/widgets/smooth_scaffold.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_back_button.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/locations/osm_location.dart';
+import 'package:foodscan/pages/prices/price_add_helper.dart';
+import 'package:foodscan/pages/prices/price_bulk_proof_card.dart';
+import 'package:foodscan/pages/prices/price_currency_card.dart';
+import 'package:foodscan/pages/prices/price_date_card.dart';
+import 'package:foodscan/pages/prices/price_location_card.dart';
+import 'package:foodscan/pages/prices/price_model.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/themes/smooth_theme_colors.dart';
+import 'package:foodscan/themes/theme_provider.dart';
+import 'package:foodscan/widgets/smooth_app_bar.dart';
+import 'package:foodscan/widgets/smooth_scaffold.dart';
 
 /// Single page that displays all the elements of bulk proof adding.
 class ProofBulkAddPage extends StatefulWidget {

@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/smooth_card.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
-import 'package:smooth_app/widgets/smooth_dropdown.dart';
-import 'package:smooth_app/widgets/smooth_explanation_banner.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/smooth_card.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
+import 'package:foodscan/widgets/smooth_dropdown.dart';
+import 'package:foodscan/widgets/smooth_explanation_banner.dart';
 
 /// A toggle to indicate whether a product has nutrition facts.
 class NutritionAvailabilityContainer extends StatelessWidget {

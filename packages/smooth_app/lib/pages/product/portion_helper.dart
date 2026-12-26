@@ -1,20 +1,21 @@
 import 'package:intl/intl.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/pages/product/nutrition_page/widgets/nutrition_container_helper.dart';
+import 'package:foodscan/query/product_query.dart';
+import 'package:foodscan/services/nutritional_value_resolver.dart';
 
 /// Helper class that computes the values of each nutrient for a portion.
 class PortionHelper {
   PortionHelper(
     final List<OrderedNutrient> localizedNutrients,
-    this.productNutriments,
+    this.product,
     this.grams,
   ) {
     _numberFormat = NumberFormat('####0.###', ProductQuery.getLocaleString());
     _populateFactoredNutrients(localizedNutrients);
   }
 
-  final Nutriments productNutriments;
+  final Product product;
 
   /// Size of the portion, in grams.
   final int grams;
@@ -68,13 +69,21 @@ class PortionHelper {
     final Nutrient nutrient,
     final String nutrientName,
   ) {
-    double? value = productNutriments.getValue(
+    ResolvedNutritionalValue? resolved = NutritionalValueResolver.resolve(
+      product,
       nutrient,
-      PerSize.oneHundredGrams,
     );
-    if (value == null) {
+    bool energyFromKcal = false;
+    if (nutrient == Nutrient.energyKJ && resolved == null) {
+      resolved = NutritionalValueResolver.resolve(product, Nutrient.energyKCal);
+      energyFromKcal = resolved != null;
+    }
+    if (resolved == null) {
       return;
     }
+    double? value = nutrient == Nutrient.energyKJ && energyFromKcal
+        ? NutrimentsHelper.fromKCalToKJ(resolved.value)
+        : resolved.value;
     final Unit unit = nutrient.typicalUnit;
     value = NutritionContainerHelper.convertWeightFromG(value, unit);
     if (unit != Unit.PERCENT) {

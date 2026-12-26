@@ -1,4 +1,4 @@
-import 'package:smooth_app/background/background_task.dart';
+import 'package:foodscan/background/background_task.dart';
 
 /// Abstract background task with paged actions.
 abstract class BackgroundTaskPaged extends BackgroundTask {

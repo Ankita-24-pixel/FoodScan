@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 /// Asset cache helper class
 class AssetCacheHelper {

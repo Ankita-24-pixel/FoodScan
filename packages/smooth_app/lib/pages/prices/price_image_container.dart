@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/cards/product_cards/smooth_product_image.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/generic_lib/widgets/picture_not_found.dart';
-import 'package:smooth_app/pages/prices/price_count_widget.dart';
-import 'package:smooth_app/resources/app_icons.dart' as icons;
+import 'package:foodscan/cards/product_cards/smooth_product_image.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/widgets/picture_not_found.dart';
+import 'package:foodscan/pages/prices/price_count_widget.dart';
+import 'package:foodscan/resources/app_icons.dart' as icons;
 
 class PriceImageContainer extends StatelessWidget {
   const PriceImageContainer({

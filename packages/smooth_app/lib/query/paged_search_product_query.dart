@@ -1,6 +1,6 @@
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/query/paged_product_query.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/query/paged_product_query.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Back-end paged queries around search.
 abstract class PagedSearchProductQuery extends PagedProductQuery {

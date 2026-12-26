@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/family_member.dart';
-import 'package:smooth_app/services/family_product_assessment.dart';
+import 'package:foodscan/data_models/family_member.dart';
+import 'package:foodscan/services/family_product_assessment.dart';
 
 FamilyMember person(int age) =>
     FamilyMember(id: 'person', name: 'Member', age: age);

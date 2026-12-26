@@ -2,15 +2,15 @@ import 'package:collection/collection.dart';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/product_cards_helper.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/image/product_image_other_page.dart';
-import 'package:smooth_app/pages/image/product_image_widget.dart';
-import 'package:smooth_app/pages/product/common/product_refresher.dart';
-import 'package:smooth_app/widgets/smooth_indicator_icon.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/product_cards_helper.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/image/product_image_other_page.dart';
+import 'package:foodscan/pages/image/product_image_widget.dart';
+import 'package:foodscan/pages/product/common/product_refresher.dart';
+import 'package:foodscan/widgets/smooth_indicator_icon.dart';
 
 /// Number of columns for the grid.
 const int _columns = 3;

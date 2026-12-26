@@ -1,5 +1,5 @@
 import 'package:http/http.dart';
-import 'package:smooth_app/database/dao_string.dart';
+import 'package:foodscan/database/dao_string.dart';
 
 /// Downloadable String that may be stored (and compared to the previous value).
 class DownloadableString {

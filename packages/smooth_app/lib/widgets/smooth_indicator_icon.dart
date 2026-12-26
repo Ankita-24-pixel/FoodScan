@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
 
 /// A circle icon (generally used to show an action)
 class SmoothIndicatorIcon extends StatelessWidget {

@@ -5,16 +5,16 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:smooth_app/data_models/product_preferences.dart';
-import 'package:smooth_app/pages/food_preferences/preferences_page_projects.dart';
-import 'package:smooth_app/pages/onboarding/onboarding_flow_navigator.dart';
-import 'package:smooth_app/pages/preferences/user_preferences_dev_mode.dart';
-import 'package:smooth_app/pages/product/product_page/footer/new_product_footer.dart';
-import 'package:smooth_app/pages/product/product_page/tabs/for_me/attributes/filters/product_for_me_collection.dart';
-import 'package:smooth_app/themes/color_schemes.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/data_models/product_preferences.dart';
+import 'package:foodscan/pages/food_preferences/preferences_page_projects.dart';
+import 'package:foodscan/pages/onboarding/onboarding_flow_navigator.dart';
+import 'package:foodscan/pages/preferences/user_preferences_dev_mode.dart';
+import 'package:foodscan/pages/product/product_page/footer/new_product_footer.dart';
+import 'package:foodscan/pages/product/product_page/tabs/for_me/attributes/filters/product_for_me_collection.dart';
+import 'package:foodscan/themes/color_schemes.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
-part 'package:smooth_app/data_models/preferences/migration/user_preferences_migration.dart';
+part 'package:foodscan/data_models/preferences/migration/user_preferences_migration.dart';
 
 /// User choice regarding the picture source.
 enum UserPictureSource {

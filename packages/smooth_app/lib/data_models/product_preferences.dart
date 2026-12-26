@@ -2,10 +2,10 @@ import 'dart:async' show Future;
 
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/data_models/downloadable_string.dart';
-import 'package:smooth_app/database/dao_string.dart';
-import 'package:smooth_app/helpers/app_helper.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/data_models/downloadable_string.dart';
+import 'package:foodscan/database/dao_string.dart';
+import 'package:foodscan/helpers/app_helper.dart';
+import 'package:foodscan/query/product_query.dart';
 
 class ProductPreferences extends ProductPreferencesManager with ChangeNotifier {
   ProductPreferences(super.productPreferencesSelection, {this.daoString});

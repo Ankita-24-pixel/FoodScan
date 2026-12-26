@@ -2,8 +2,8 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:permission_handler/permission_handler.dart';
-import 'package:smooth_app/helpers/camera_helper.dart';
-import 'package:smooth_app/services/smooth_services.dart';
+import 'package:foodscan/helpers/camera_helper.dart';
+import 'package:foodscan/services/smooth_services.dart';
 
 class PermissionListener extends ValueNotifier<DevicePermission> {
   PermissionListener({required this.permission})

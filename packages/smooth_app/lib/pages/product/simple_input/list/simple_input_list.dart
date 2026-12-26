@@ -3,12 +3,12 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/helpers/haptic_feedback_helper.dart';
-import 'package:smooth_app/pages/product/simple_input/list/simple_input_list_item.dart';
-import 'package:smooth_app/pages/product/simple_input/list/suggestions/list_suggestions.dart';
-import 'package:smooth_app/pages/product/simple_input/simple_input_page_helpers.dart';
-import 'package:smooth_app/themes/theme_provider.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/helpers/haptic_feedback_helper.dart';
+import 'package:foodscan/pages/product/simple_input/list/simple_input_list_item.dart';
+import 'package:foodscan/pages/product/simple_input/list/suggestions/list_suggestions.dart';
+import 'package:foodscan/pages/product/simple_input/simple_input_page_helpers.dart';
+import 'package:foodscan/themes/theme_provider.dart';
 
 /// A list used in the [SimpleInputPage] to display a list of items.
 class SimpleInputList extends StatelessWidget {

@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/data_models/fetched_product.dart';
-import 'package:smooth_app/data_models/preferences/user_preferences.dart';
-import 'package:smooth_app/database/dao_string_list.dart';
-import 'package:smooth_app/database/local_database.dart';
-import 'package:smooth_app/helpers/analytics_helper.dart';
-import 'package:smooth_app/helpers/barcode_utils.dart';
-import 'package:smooth_app/helpers/provider_helper.dart';
-import 'package:smooth_app/helpers/string_extension.dart';
-import 'package:smooth_app/l10n/app_localizations.dart';
-import 'package:smooth_app/pages/navigator/app_navigator.dart';
-import 'package:smooth_app/pages/product/common/product_dialog_helper.dart';
-import 'package:smooth_app/pages/product/common/product_query_page_helper.dart';
-import 'package:smooth_app/pages/product/common/search_helper.dart';
-import 'package:smooth_app/pages/search/product_type_search_selector.dart';
-import 'package:smooth_app/query/keywords_product_query.dart';
+import 'package:foodscan/data_models/fetched_product.dart';
+import 'package:foodscan/data_models/preferences/user_preferences.dart';
+import 'package:foodscan/database/dao_string_list.dart';
+import 'package:foodscan/database/local_database.dart';
+import 'package:foodscan/helpers/analytics_helper.dart';
+import 'package:foodscan/helpers/barcode_utils.dart';
+import 'package:foodscan/helpers/provider_helper.dart';
+import 'package:foodscan/helpers/string_extension.dart';
+import 'package:foodscan/l10n/app_localizations.dart';
+import 'package:foodscan/pages/navigator/app_navigator.dart';
+import 'package:foodscan/pages/product/common/product_dialog_helper.dart';
+import 'package:foodscan/pages/product/common/product_query_page_helper.dart';
+import 'package:foodscan/pages/product/common/search_helper.dart';
+import 'package:foodscan/pages/search/product_type_search_selector.dart';
+import 'package:foodscan/query/keywords_product_query.dart';
 
 /// Search helper dedicated to product search.
 class SearchProductHelper extends SearchHelper {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/generic_lib/design_constants.dart';
-import 'package:smooth_app/pages/input/smooth_autocomplete_text_field.dart';
-import 'package:smooth_app/query/product_query.dart';
+import 'package:foodscan/generic_lib/design_constants.dart';
+import 'package:foodscan/pages/input/smooth_autocomplete_text_field.dart';
+import 'package:foodscan/query/product_query.dart';
 
 /// Simple input text field, with autocompletion.
 class SimpleInputTextField extends StatefulWidget {

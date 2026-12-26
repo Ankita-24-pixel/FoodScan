@@ -1,6 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:smooth_app/pages/prices/price_taxonomy_repository.dart';
+import 'package:foodscan/pages/prices/price_taxonomy_repository.dart';
 
 /// Helper for "Origins" tag localization.
 class PriceOriginRepository extends PriceTaxonomyRepository<TaxonomyOrigin> {

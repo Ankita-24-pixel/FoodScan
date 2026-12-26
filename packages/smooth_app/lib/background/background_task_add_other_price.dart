@@ -3,11 +3,11 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:openfoodfacts/openfoodfacts.dart';
 import 'package:provider/provider.dart';
-import 'package:smooth_app/background/background_task.dart';
-import 'package:smooth_app/background/background_task_price.dart';
-import 'package:smooth_app/background/background_task_queue.dart';
-import 'package:smooth_app/background/operation_type.dart';
-import 'package:smooth_app/database/local_database.dart';
+import 'package:foodscan/background/background_task.dart';
+import 'package:foodscan/background/background_task_price.dart';
+import 'package:foodscan/background/background_task_queue.dart';
+import 'package:foodscan/background/operation_type.dart';
+import 'package:foodscan/database/local_database.dart';
 
 /// Background task about adding prices to an existing proof.
 class BackgroundTaskAddOtherPrice extends BackgroundTaskPrice {
