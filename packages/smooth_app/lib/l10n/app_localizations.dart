@@ -870,13 +870,13 @@ abstract class AppLocalizations {
   /// No description provided for @welcomeToOpenFoodFacts.
   ///
   /// In en, this message translates to:
-  /// **'Welcome to Open Food Facts'**
+  /// **'Welcome to FoodScan'**
   String get welcomeToOpenFoodFacts;
 
   /// Description of Open Food Facts organization.
   ///
   /// In en, this message translates to:
-  /// **'Open Food Facts is a global non-profit powered by local communities.'**
+  /// **'FoodScan is a global non-profit powered by local communities.'**
   String get whatIsOff;
 
   /// Description of what a user can use the product data for.
@@ -906,7 +906,7 @@ abstract class AppLocalizations {
   /// No description provided for @sign_in_text.
   ///
   /// In en, this message translates to:
-  /// **'Sign in to your Open Food Facts account to save your contributions'**
+  /// **'Sign in to your FoodScan account to save your contributions'**
   String get sign_in_text;
 
   /// No description provided for @incorrect_credentials.
@@ -1173,10 +1173,10 @@ abstract class AppLocalizations {
   /// **'Passwords don\'t match'**
   String get sign_up_page_confirm_password_error_invalid;
 
-  /// I agree to the Open Food Facts is followed by sign_up_page_terms_text
+  /// I agree to the FoodScan is followed by sign_up_page_terms_text
   ///
   /// In en, this message translates to:
-  /// **'I agree to the Open Food Facts'**
+  /// **'I agree to the FoodScan'**
   String get sign_up_page_agree_text;
 
   /// terms of use and contribution is preceded by sign_up_page_agree_text
@@ -1218,7 +1218,7 @@ abstract class AppLocalizations {
   /// No description provided for @sign_up_page_subscribe_checkbox.
   ///
   /// In en, this message translates to:
-  /// **'I\'d like to subscribe to the Open Food Facts newsletter (You can unsubscribe from it at any time)'**
+  /// **'I\'d like to subscribe to the FoodScan newsletter (You can unsubscribe from it at any time)'**
   String get sign_up_page_subscribe_checkbox;
 
   /// No description provided for @sign_up_page_user_name_already_used.
@@ -1524,7 +1524,7 @@ abstract class AppLocalizations {
   /// No description provided for @question_sign_in_text.
   ///
   /// In en, this message translates to:
-  /// **'Sign in to your Open Food Facts account to get credit for your contributions'**
+  /// **'Sign in to your FoodScan account to get credit for your contributions'**
   String get question_sign_in_text;
 
   /// No description provided for @question_yes_button_accessibility_value.
@@ -1614,7 +1614,7 @@ abstract class AppLocalizations {
   /// No description provided for @myPreferences_food_comment.
   ///
   /// In en, this message translates to:
-  /// **'Choose what information about food matters most to you, in order to rank food according to your preferences, see the information you care about first, and get a compatibility summary. Those food preferences stay on your device, and are not associated with your Open Food Facts contributor account if you have one.'**
+  /// **'Choose what information about food matters most to you, in order to rank food according to your preferences, see the information you care about first, and get a compatibility summary. Those food preferences stay on your device, and are not associated with your FoodScan contributor account if you have one.'**
   String get myPreferences_food_comment;
 
   /// No description provided for @myPreferences_beauty_title.
@@ -3323,18 +3323,6 @@ abstract class AppLocalizations {
   /// **'Connect with us'**
   String get connect_with_us;
 
-  /// No description provided for @tiktok.
-  ///
-  /// In en, this message translates to:
-  /// **'Follow us on TikTok'**
-  String get tiktok;
-
-  /// No description provided for @tiktok_link.
-  ///
-  /// In en, this message translates to:
-  /// **'https://www.tiktok.com/@openfoodfacts'**
-  String get tiktok_link;
-
   /// No description provided for @instagram.
   ///
   /// In en, this message translates to:
@@ -3344,7 +3332,7 @@ abstract class AppLocalizations {
   /// No description provided for @instagram_link.
   ///
   /// In en, this message translates to:
-  /// **'https://instagram.com/open.food.facts'**
+  /// **''**
   String get instagram_link;
 
   /// No description provided for @twitter.
@@ -3356,32 +3344,8 @@ abstract class AppLocalizations {
   /// No description provided for @twitter_link.
   ///
   /// In en, this message translates to:
-  /// **'https://www.twitter.com/openfoodfacts'**
+  /// **''**
   String get twitter_link;
-
-  /// No description provided for @mastodon.
-  ///
-  /// In en, this message translates to:
-  /// **'Follow us on Mastodon'**
-  String get mastodon;
-
-  /// No description provided for @mastodon_link.
-  ///
-  /// In en, this message translates to:
-  /// **'https://mastodon.social/@openfoodfacts'**
-  String get mastodon_link;
-
-  /// No description provided for @bsky.
-  ///
-  /// In en, this message translates to:
-  /// **'Follow us on BlueSky'**
-  String get bsky;
-
-  /// No description provided for @bsky_link.
-  ///
-  /// In en, this message translates to:
-  /// **'https://bsky.app/profile/openfoodfacts.bsky.social'**
-  String get bsky_link;
 
   /// No description provided for @blog.
   ///

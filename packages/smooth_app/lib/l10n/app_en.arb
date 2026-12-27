@@ -258,9 +258,9 @@
     "description": "Looking for: BARCODE"
   },
   "@Introduction screen": {},
-  "welcomeToOpenFoodFacts": "Welcome to Open Food Facts",
+  "welcomeToOpenFoodFacts": "Welcome to FoodScan",
   "@welcomeToOpenFoodFacts": {},
-  "whatIsOff": "Open Food Facts is a global non-profit powered by local communities.",
+  "whatIsOff": "FoodScan is a global non-profit powered by local communities.",
   "@whatIsOff": {
     "description": "Description of Open Food Facts organization."
   },
@@ -278,7 +278,7 @@
   },
   "server_error_open_new_issue": "No server response! You may open an issue with the following link.",
   "@user_management": {},
-  "sign_in_text": "Sign in to your Open Food Facts account to save your contributions",
+  "sign_in_text": "Sign in to your FoodScan account to save your contributions",
   "incorrect_credentials": "Incorrect username or password.",
   "password_lost_incorrect_credentials": "This email or username doesn't exist. Please check your credentials.",
   "password_lost_server_unavailable": "We are currently experiencing slowdowns on our servers and we apologise for it. Please try again later.",
@@ -384,9 +384,9 @@
   "sign_up_page_confirm_password_hint": "Confirm Password",
   "sign_up_page_confirm_password_error_empty": "Please confirm the password",
   "sign_up_page_confirm_password_error_invalid": "Passwords don't match",
-  "sign_up_page_agree_text": "I agree to the Open Food Facts",
+  "sign_up_page_agree_text": "I agree to the FoodScan",
   "@sign_up_page_agree_text": {
-    "description": "I agree to the Open Food Facts is followed by sign_up_page_terms_text"
+    "description": "I agree to the FoodScan is followed by sign_up_page_terms_text"
   },
   "sign_up_page_terms_text": "terms of use and contribution",
   "@sign_up_page_terms_text": {
@@ -403,7 +403,7 @@
   "sign_up_page_producer_checkbox": "I am a food producer",
   "sign_up_page_producer_hint": "Producer/brand",
   "sign_up_page_producer_error_empty": "Please enter a producer or a brand name",
-  "sign_up_page_subscribe_checkbox": "I'd like to subscribe to the Open Food Facts newsletter (You can unsubscribe from it at any time)",
+  "sign_up_page_subscribe_checkbox": "I'd like to subscribe to the FoodScan newsletter (You can unsubscribe from it at any time)",
   "sign_up_page_user_name_already_used": "The user name already exists, please choose another username.",
   "sign_up_page_email_already_exists": "already exists, login to the account or try with another email.",
   "sign_up_page_provide_valid_email": "Please provide a valid email address.",
@@ -549,7 +549,7 @@
   "@contribute_to_get_rewards": {
     "description": "Button description shown on a product, clicking the button opens a card with unanswered product questions, users can answer these to contribute to Open Food Facts."
   },
-  "question_sign_in_text": "Sign in to your Open Food Facts account to get credit for your contributions",
+  "question_sign_in_text": "Sign in to your FoodScan account to get credit for your contributions",
   "question_yes_button_accessibility_value": "Answer with yes",
   "question_no_button_accessibility_value": "Answer with no",
   "question_skip_button_accessibility_value": "Skip this question",
@@ -574,7 +574,7 @@
   "myPreferences_not_configured_yet": "You haven't set any preference yet.",
   "myPreferences_food_title": "Food Preferences",
   "myPreferences_food_subtitle": "Choose what information about food matters most to you.",
-  "myPreferences_food_comment": "Choose what information about food matters most to you, in order to rank food according to your preferences, see the information you care about first, and get a compatibility summary. Those food preferences stay on your device, and are not associated with your Open Food Facts contributor account if you have one.",
+  "myPreferences_food_comment": "Choose what information about food matters most to you, in order to rank food according to your preferences, see the information you care about first, and get a compatibility summary. Those food preferences stay on your device, and are not associated with your FoodScan contributor account if you have one.",
   "myPreferences_beauty_title": "Preferences for cosmetics",
   "myPreferences_beauty_subtitle": "Choose what information about cosmetics products matters most to you.",
   "myPreferences_product_title": "Preferences for other products",
@@ -1430,16 +1430,10 @@
   },
   "retry_button_label": "Retry",
   "connect_with_us": "Connect with us",
-  "tiktok": "Follow us on TikTok",
-  "tiktok_link": "https://www.tiktok.com/@openfoodfacts",
   "instagram": "Follow us on Instagram",
-  "instagram_link": "https://instagram.com/open.food.facts",
+  "instagram_link": "",
   "twitter": "Follow us on X (formerly Twitter)",
-  "twitter_link": "https://www.twitter.com/openfoodfacts",
-  "mastodon": "Follow us on Mastodon",
-  "mastodon_link": "https://mastodon.social/@openfoodfacts",
-  "bsky": "Follow us on BlueSky",
-  "bsky_link": "https://bsky.app/profile/openfoodfacts.bsky.social",
+  "twitter_link": "",
   "blog": "Blog",
   "faq": "FAQ",
   "discover": "Discover",

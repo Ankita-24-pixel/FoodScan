@@ -6,8 +6,6 @@ import 'package:foodscan/pages/preferences_v2/cards/preference_card.dart';
 import 'package:foodscan/pages/preferences_v2/pages/licenses_page.dart';
 import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
 import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:foodscan/pages/preferences_v2/tiles/url_preference_tile.dart';
-import 'package:foodscan/query/product_query.dart';
 import 'package:foodscan/resources/app_icons.dart' as icons;
 import 'package:foodscan/themes/smooth_theme_colors.dart';
 import 'package:foodscan/themes/theme_provider.dart';
@@ -22,12 +20,7 @@ class LegalInformationRoot extends PreferencesRoot {
 
     return <PreferenceCard>[
       PreferenceCard(
-        tiles: <PreferenceTile>[
-          _buildTermsOfUseTile(appLocalizations),
-          _buildLegalMentionsTile(appLocalizations),
-          _buildPrivacyPolicyTile(appLocalizations),
-          _buildLicensesTile(context, appLocalizations),
-        ],
+        tiles: <PreferenceTile>[_buildLicensesTile(context, appLocalizations)],
       ),
     ];
   }
@@ -35,37 +28,6 @@ class LegalInformationRoot extends PreferencesRoot {
   @override
   WidgetBuilder? getHeader() =>
       (_) => const _LegalInformationHeader();
-
-  // Legal Information section
-  UrlPreferenceTile _buildTermsOfUseTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Document(),
-      title: appLocalizations.preferences_terms_of_use,
-      url: ProductQuery.replaceSubdomain(
-        'https://world.openfoodfacts.org/terms-of-use',
-      ),
-    );
-  }
-
-  UrlPreferenceTile _buildLegalMentionsTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Document(),
-      title: appLocalizations.preferences_legal_mentions,
-      url: ProductQuery.replaceSubdomain(
-        'https://world.openfoodfacts.org/legal',
-      ),
-    );
-  }
-
-  UrlPreferenceTile _buildPrivacyPolicyTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Document(),
-      title: appLocalizations.preferences_privacy_policy,
-      url: ProductQuery.replaceSubdomain(
-        'https://world.openfoodfacts.org/privacy',
-      ),
-    );
-  }
 
   PreferenceTile _buildLicensesTile(
     BuildContext context,
@@ -123,7 +85,7 @@ class _LegalInformationHeader extends StatelessWidget {
                 borderRadius: const BorderRadius.vertical(top: ROUNDED_RADIUS),
               ),
               child: Padding(
-                padding: EdgeInsetsDirectional.symmetric(
+                padding: const EdgeInsetsDirectional.symmetric(
                   horizontal: SMALL_SPACE,
                   vertical: MEDIUM_SPACE,
                 ),

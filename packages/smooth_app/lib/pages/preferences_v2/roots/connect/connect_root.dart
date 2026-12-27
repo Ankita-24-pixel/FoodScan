@@ -2,19 +2,15 @@ import 'package:device_info_plus/device_info_plus.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_email_sender/flutter_email_sender.dart';
-import 'package:openfoodfacts/openfoodfacts.dart';
-import 'package:package_info_plus/package_info_plus.dart';
 import 'package:foodscan/generic_lib/dialogs/smooth_alert_dialog.dart';
-import 'package:foodscan/helpers/user_feedback_helper.dart';
 import 'package:foodscan/l10n/app_localizations.dart';
 import 'package:foodscan/pages/preferences_v2/cards/preference_card.dart';
 import 'package:foodscan/pages/preferences_v2/roots/connect/send_email_dialog.dart';
 import 'package:foodscan/pages/preferences_v2/roots/preferences_root.dart';
 import 'package:foodscan/pages/preferences_v2/tiles/preference_tile.dart';
-import 'package:foodscan/pages/preferences_v2/tiles/url_preference_tile.dart';
-import 'package:foodscan/query/product_query.dart';
 import 'package:foodscan/resources/app_icons.dart' as icons;
 import 'package:foodscan/services/smooth_services.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 
 class ConnectRoot extends PreferencesRoot {
   const ConnectRoot({required super.title});
@@ -25,91 +21,13 @@ class ConnectRoot extends PreferencesRoot {
 
     return <PreferenceCard>[
       PreferenceCard(
-        title: appLocalizations.preferences_connect_community_updates_title,
-        tiles: <PreferenceTile>[
-          _buildBlogTile(appLocalizations),
-          _buildNewsletterTile(appLocalizations),
-          _buildCommunityCalendarTile(appLocalizations),
-        ],
-      ),
-      PreferenceCard(
-        title: appLocalizations.preferences_connect_community_help_title,
-        tiles: <PreferenceTile>[
-          _buildForumTile(appLocalizations),
-          _buildSlackTile(appLocalizations),
-        ],
-      ),
-      PreferenceCard(
         title: appLocalizations.preferences_connect_improve_app_title,
         tiles: <PreferenceTile>[
           _buildDebugInfoTile(context, appLocalizations),
           _buildFeedbackTile(context, appLocalizations),
-          _buildSurveyTile(appLocalizations),
-        ],
-      ),
-      PreferenceCard(
-        title: appLocalizations.preferences_connect_professionals_title,
-        tiles: <PreferenceTile>[
-          _buildProPageTile(appLocalizations),
-          _buildProEmailTile(context, appLocalizations),
-        ],
-      ),
-      PreferenceCard(
-        title: appLocalizations.preferences_connect_press_title,
-        tiles: <PreferenceTile>[
-          _buildPressPageTile(appLocalizations),
-          _buildPressEmailTile(context, appLocalizations),
         ],
       ),
     ];
-  }
-
-  // Community Updates section
-  UrlPreferenceTile _buildNewsletterTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Newsletter(),
-      title: appLocalizations.contact_title_newsletter,
-      subtitleText: appLocalizations.preferences_connect_newsletter_subtitle,
-      url: 'https://link.openfoodfacts.org/newsletter-en',
-    );
-  }
-
-  UrlPreferenceTile _buildCommunityCalendarTile(
-    AppLocalizations appLocalizations,
-  ) {
-    return UrlPreferenceTile(
-      icon: const icons.Calendar.add(),
-      title: appLocalizations.preferences_connect_community_calendar_title,
-      subtitleText:
-          appLocalizations.preferences_connect_community_calendar_subtitle,
-      url: 'https://wiki.openfoodfacts.org/Events',
-    );
-  }
-
-  UrlPreferenceTile _buildBlogTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      leading: const icons.Megaphone(),
-      title: appLocalizations.preferences_connect_blog_title,
-      subtitleText: appLocalizations.preferences_connect_blog_subtitle,
-      url: 'https://blog.openfoodfacts.org',
-    );
-  }
-
-  // Community Help section
-  UrlPreferenceTile _buildForumTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Forum(),
-      title: appLocalizations.support_via_forum,
-      url: 'https://forum.openfoodfacts.org/',
-    );
-  }
-
-  UrlPreferenceTile _buildSlackTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.SocialNetwork.slack(),
-      title: appLocalizations.support_join_slack,
-      url: 'https://slack.openfoodfacts.org/',
-    );
   }
 
   // Improve App section
@@ -149,73 +67,6 @@ class ConnectRoot extends PreferencesRoot {
               '${appLocalizations.help_with_openfoodfacts} (Feedback on the FoodScan app)',
         );
       },
-    );
-  }
-
-  UrlPreferenceTile _buildSurveyTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Feedback.form(),
-      title: appLocalizations.preferences_connect_survey_title,
-      subtitleText: appLocalizations.preferences_connect_survey_subtitle,
-      url: UserFeedbackHelper.getFeedbackFormLink(),
-    );
-  }
-
-  // Professionals section
-  UrlPreferenceTile _buildProPageTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.Producer(),
-      title: appLocalizations.contact_title_pro_page,
-      subtitleText: appLocalizations.preferences_connect_pro_subtitle,
-      url: ProductQuery.replaceSubdomain(
-        'https://world.pro.openfoodfacts.org/',
-      ),
-    );
-  }
-
-  PreferenceTile _buildProEmailTile(
-    BuildContext context,
-    AppLocalizations appLocalizations,
-  ) {
-    return PreferenceTile(
-      icon: const icons.Message.edit(),
-      title: appLocalizations.contact_title_pro_email,
-      subtitleText: appLocalizations.preferences_connect_pro_email_subtitle,
-      onTap: () async => _sendEmail(
-        context: context,
-        recipient: ProductQuery.getLanguage() == OpenFoodFactsLanguage.FRENCH
-            ? 'producteurs@openfoodfacts.org'
-            : 'producers@openfoodfacts.org',
-        appLocalizations: appLocalizations,
-      ),
-    );
-  }
-
-  // Press section
-  UrlPreferenceTile _buildPressPageTile(AppLocalizations appLocalizations) {
-    return UrlPreferenceTile(
-      icon: const icons.News.press(),
-      title: appLocalizations.contact_title_press_page,
-      subtitleText: appLocalizations.preferences_connect_press_page_subtitle,
-      url: 'https://world.openfoodfacts.org/press',
-    );
-  }
-
-  PreferenceTile _buildPressEmailTile(
-    BuildContext context,
-    AppLocalizations appLocalizations,
-  ) {
-    return PreferenceTile(
-      icon: const icons.Message.edit(),
-      title: appLocalizations.contact_title_press_email,
-      subtitleText: appLocalizations.preferences_connect_press_email_subtitle,
-      onTap: () async => _sendEmail(
-        context: context,
-        recipient: ProductQuery.getLanguage() == OpenFoodFactsLanguage.FRENCH
-            ? 'presse@openfoodfacts.org'
-            : 'press@openfoodfacts.org',
-        appLocalizations: appLocalizations,
-      ),
     );
   }
 
